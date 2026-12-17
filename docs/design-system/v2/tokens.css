@@ -1,0 +1,3 @@
+:root{--cn-canvas:#F5F8F2;--cn-surface:#FFFFFF;--cn-ink:#20392C;--cn-muted:#576E5D;--cn-line:#C9D7C2;--cn-night:#112D23;--cn-green:#237A39;--cn-lime:#C5EBA5;--cn-blue:#385F8A;--cn-purple:#78549A;--cn-copper:#9B572C;--cn-danger:#A33636;--cn-review:#EEE7F5;--cn-approved:#E6F1DF;--cn-running:#E5EDF6;--cn-warning:#FFF0D7;--cn-font:Arial,Helvetica,sans-serif;--cn-mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;--cn-space-1:4px;--cn-space-2:8px;--cn-space-3:12px;--cn-space-4:16px;--cn-space-6:24px;--cn-space-8:32px;--cn-radius:0px;--cn-control-h:40px;--cn-sidebar:188px;--cn-focus:3px solid #78549A;--cn-motion:160ms;}
+
+:root{--cn-film-separator:64px;--cn-film-banner-min:230px;--cn-film-parallax-max:40px;--cn-film-text-scrim:.92;}

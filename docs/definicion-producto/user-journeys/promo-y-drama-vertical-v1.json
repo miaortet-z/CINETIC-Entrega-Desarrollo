@@ -1,0 +1,988 @@
+{
+  "fecha": "2026-12-06",
+  "version": "1.0",
+  "estado": "Propuesta UX para validación sin implementación ni prueba de usuarios",
+  "journeys": [
+    {
+      "id": "UJ01",
+      "titulo": "Promo de concurso preparación y aprobación",
+      "responsable": "Directora de producción con realización y postproducción",
+      "inicio": "Proyecto sin crear y guion técnico incompleto disponible",
+      "fin": "Paquete de producción aprobado con alcance y gasto autorizados",
+      "pasos": [
+        {
+          "id": "UJ01-01",
+          "fase": "Alta",
+          "actor": "DP",
+          "click": "Pulsar Nueva producción",
+          "entrada": "Nombre provisional Última llave y cliente de ejemplo.",
+          "decision_sistema": "Se abre un proyecto vacío. No hereda costes, derechos ni estilo de otro cliente.",
+          "entregable": "Borrador de proyecto PROMO01."
+        },
+        {
+          "id": "UJ01-02",
+          "fase": "Alta",
+          "actor": "DP",
+          "click": "Seleccionar Promo concurso en Formato",
+          "entrada": "Duración principal 60 s; piezas 30 s y 15 s; 16:9.",
+          "decision_sistema": "Revisar la estructura sugerida y mantener separados formato editorial y perfil técnico.",
+          "entregable": "Formato de proyecto fijado a una versión."
+        },
+        {
+          "id": "UJ01-03",
+          "fase": "Alta",
+          "actor": "DP",
+          "click": "Pulsar Guardar alcance",
+          "entrada": "Destino de emisión, idiomas y entregables solicitados.",
+          "decision_sistema": "Elegir película final, proyecto Premiere con primer corte y medios. Los valores son requisitos del encargo.",
+          "entregable": "Alcance v1 y lista de entregas."
+        },
+        {
+          "id": "UJ01-04",
+          "fase": "Alta",
+          "actor": "DP",
+          "click": "Pulsar Equipo y permisos",
+          "entrada": "Personas invitadas y sus roles del proyecto.",
+          "decision_sistema": "Designar realización, DF, postproducción, montador y cliente; asignar quién aprueba y quién autoriza gasto.",
+          "entregable": "Matriz de autoridad propuesta para este proyecto."
+        },
+        {
+          "id": "UJ01-05",
+          "fase": "Entrada",
+          "actor": "DP",
+          "click": "Pulsar Subir guion técnico",
+          "entrada": "promo_guion_v1.docx o PDF con texto; versión y autor.",
+          "decision_sistema": "El sistema extrae secuencias, voz, acciones y duraciones; marca campos dudosos e incompletos.",
+          "entregable": "Guion importado como original inmutable."
+        },
+        {
+          "id": "UJ01-06",
+          "fase": "Entrada",
+          "actor": "R",
+          "click": "Pulsar Revisar extracción",
+          "entrada": "Original y desglose extraído lado a lado.",
+          "decision_sistema": "Corregir escena, intención, texto y duración. Confirmar las correcciones; la propuesta no modifica el original.",
+          "entregable": "Desglose corregido v1 con vínculo al guion."
+        },
+        {
+          "id": "UJ01-07",
+          "fase": "Entrada",
+          "actor": "DP",
+          "click": "Pulsar Añadir carpeta de materiales",
+          "entrada": "Carpeta de rodaje, logos, fotografías y archivo; selección múltiple o arrastre.",
+          "decision_sistema": "El sistema propone inventario, proxies y duplicados. Conservar originales y señalar archivos no leídos.",
+          "entregable": "Inventario con identificadores de assets."
+        },
+        {
+          "id": "UJ01-08",
+          "fase": "Entrada",
+          "actor": "DP",
+          "click": "Pulsar Importar permisos",
+          "entrada": "permisos_assets.xlsx o CSV; cesiones y licencias adjuntas.",
+          "decision_sistema": "Vincular cada fila con un asset. Datos ausentes quedan Pendiente; una licencia no se infiere de una imagen.",
+          "entregable": "Matriz asset uso territorio vigencia y evidencias."
+        },
+        {
+          "id": "UJ01-09",
+          "fase": "Entrada",
+          "actor": "DP",
+          "click": "Pulsar Tipos de material permitidos",
+          "entrada": "Autorizar rodaje propio, archivo licenciado, grafismo e IA; límites de transformación.",
+          "decision_sistema": "Guardar reglas propias del proyecto. Una imagen utilizable como referencia no queda autorizada como plano final.",
+          "entregable": "Política de materiales PROMO01 v1."
+        },
+        {
+          "id": "UJ01-10",
+          "fase": "Tratamiento",
+          "actor": "R",
+          "click": "Pulsar Guardar tratamiento",
+          "entrada": "Tono, estructura, ritmo y reglas de realización; referencias opcionales.",
+          "decision_sistema": "Fijar, por ejemplo, alternancia de acción y reacción humana. No aplicar el estilo true crime por defecto.",
+          "entregable": "Tratamiento de realización v1."
+        },
+        {
+          "id": "UJ01-11",
+          "fase": "Tratamiento",
+          "actor": "R",
+          "click": "Pulsar Buscar referencias si faltan",
+          "entrada": "Descripción del tono y fuentes permitidas.",
+          "decision_sistema": "El sistema lista candidatas, procedencia y uso propuesto. Buscar no equivale a comprar ni aprobar.",
+          "entregable": "Selección de referencias Pendiente de validar."
+        },
+        {
+          "id": "UJ01-12",
+          "fase": "Tratamiento",
+          "actor": "R",
+          "click": "Pulsar Validar selección",
+          "entrada": "Candidatas vistas ampliadas; aceptación o motivo de rechazo.",
+          "decision_sistema": "Solo referencias aceptadas pasan al tratamiento. Si ninguna sirve, volver a buscar o continuar sin ellas.",
+          "entregable": "Referencias aprobadas y descartes registrados."
+        },
+        {
+          "id": "UJ01-13",
+          "fase": "Tratamiento",
+          "actor": "DF",
+          "click": "Pulsar Guardar guía de fotografía",
+          "entrada": "Cámara y óptica de referencia, luz, movimiento y color; archivos de look permitidos.",
+          "decision_sistema": "Marcar qué es intención visual IA y qué corresponde a rodaje real. El DF mantiene la decisión.",
+          "entregable": "Guía fotográfica y fuentes de look v1."
+        },
+        {
+          "id": "UJ01-14",
+          "fase": "Tratamiento",
+          "actor": "POST",
+          "click": "Pulsar Guardar perfil de entrega",
+          "entrada": "Especificación del medio y de las versiones; audio, color, títulos y subtítulos aplicables.",
+          "decision_sistema": "Revisar compatibilidad de fuentes y salida. Si falta especificación, pedirla antes de cerrar el perfil.",
+          "entregable": "Perfil técnico v1 y preguntas abiertas."
+        },
+        {
+          "id": "UJ01-15",
+          "fase": "Plan",
+          "actor": "R",
+          "click": "Pulsar Proponer cobertura",
+          "entrada": "Guion, tratamiento, inventario y reglas guardadas.",
+          "decision_sistema": "El planificador propone qué usar, transformar, buscar, rodar o generar por plano; explica huecos del guion.",
+          "entregable": "Cobertura y alternativas por secuencia."
+        },
+        {
+          "id": "UJ01-16",
+          "fase": "Plan",
+          "actor": "R",
+          "click": "Pulsar Elegir alternativa de plano",
+          "entrada": "Comparación de reutilización, transformación, rodaje y generación.",
+          "decision_sistema": "Aceptar una vía por plano o pedir otra propuesta. Una escena sin cobertura queda visible como pendiente.",
+          "entregable": "Plan de realización editable v1."
+        },
+        {
+          "id": "UJ01-17",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Definir objetivo y límites",
+          "entrada": "Presupuesto objetivo, fecha, horas disponibles y bolsa de pruebas autorizable.",
+          "decision_sistema": "Separar horas humanas, modelos, créditos, voz, licencias, rodaje y revisiones. No convertir todo en tokens.",
+          "entregable": "Límites de coste y calendario propuestos."
+        },
+        {
+          "id": "UJ01-18",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Calcular viabilidad",
+          "entrada": "Cobertura elegida, tarifas del proyecto y número de revisiones.",
+          "decision_sistema": "Obtener rangos, supuestos, necesidad de grabar y dependencias. El cálculo no autoriza el gasto.",
+          "entregable": "Estimación v1 y calendario preliminar."
+        },
+        {
+          "id": "UJ01-19",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Comparar planes",
+          "entrada": "Plan económico, plan de calidad y propuesta equilibrada.",
+          "decision_sistema": "Elegir o devolver una alternativa. Si excede coste o fecha, ajustar cobertura antes de producir.",
+          "entregable": "Plan preferido con compromisos explícitos."
+        },
+        {
+          "id": "UJ01-20",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Autorizar bolsa de pruebas",
+          "entrada": "Importe máximo y tareas de preparación concretas.",
+          "decision_sistema": "Autoriza solo storyboard, muestras de imagen y voz necesarias para la revisión. No libera el lote completo.",
+          "entregable": "Autorización acotada de preparación."
+        },
+        {
+          "id": "UJ01-21",
+          "fase": "PPM",
+          "actor": "R",
+          "click": "Pulsar Generar storyboard de revisión",
+          "entrada": "Plan preferido y referencias aprobadas.",
+          "decision_sistema": "Consumir únicamente la bolsa autorizada; revisar imágenes clave y duración antes de presentar al cliente.",
+          "entregable": "Storyboard o animatic de propuesta."
+        },
+        {
+          "id": "UJ01-22",
+          "fase": "PPM",
+          "actor": "DP",
+          "click": "Activar Preparar PPM",
+          "entrada": "Trece apartados, participantes, alternativas y preguntas.",
+          "decision_sistema": "Elegir capítulos aplicables; justificar No aplica donde corresponda. Los copilotos preparan propuestas.",
+          "entregable": "Libro de PPM v1 en estado Borrador."
+        },
+        {
+          "id": "UJ01-23",
+          "fase": "PPM",
+          "actor": "R y DF",
+          "click": "Pulsar Solicitar revisión del tratamiento",
+          "entrada": "Storyboard, casting, fotografía, arte y voces en sus versiones exactas.",
+          "decision_sistema": "Cada especialista acepta o solicita cambios. Una pregunta requerida sin respuesta impide cerrar ese punto.",
+          "entregable": "Paquetes creativos listos para revisión del cliente."
+        },
+        {
+          "id": "UJ01-24",
+          "fase": "PPM",
+          "actor": "C",
+          "click": "Pulsar Aprobar propuesta en la PPM",
+          "entrada": "Versión presentada y alcance de aprobación del cliente o agencia.",
+          "decision_sistema": "Aprobar solo los temas asignados o pedir cambios con comentario. Aprobación parcial no cierra el conjunto.",
+          "entregable": "Decisiones de cliente con autor y versión."
+        },
+        {
+          "id": "UJ01-25",
+          "fase": "PPM",
+          "actor": "DP",
+          "click": "Pulsar Cerrar reunión y preparar acta",
+          "entrada": "Puntos cerrados, pendientes, preguntas y responsables.",
+          "decision_sistema": "Finalizar la reunión conserva pendientes. Revisar el acta; su preparación no la envía.",
+          "entregable": "Acta v1 y libro exportable."
+        },
+        {
+          "id": "UJ01-26",
+          "fase": "PPM",
+          "actor": "DP",
+          "click": "Pulsar Autorizar plan aprobado",
+          "entrada": "Plan, presupuesto, calendario y aprobaciones vigentes.",
+          "decision_sistema": "A1 plan y A2 tratamiento quedan cerrados solo para el alcance aprobado. Bloquear dependencias pendientes.",
+          "entregable": "Paquete PROMO01_BASE_v1 y trabajo liberado para UJ02."
+        }
+      ]
+    },
+    {
+      "id": "UJ02",
+      "titulo": "Promo de concurso producción montaje y entrega",
+      "responsable": "Realizador y director de postproducción con producción y montaje",
+      "inicio": "PROMO01_BASE_v1 aprobado y bolsa de ejecución autorizada",
+      "fin": "Promo final y versiones con proyecto Premiere editable y medios verificados",
+      "pasos": [
+        {
+          "id": "UJ02-01",
+          "fase": "Preparación",
+          "actor": "R",
+          "click": "Pulsar Abrir paquete aprobado",
+          "entrada": "PROMO01_BASE_v1 de UJ01.",
+          "decision_sistema": "Comprobar versión, pendientes y alcance liberado. No usar una revisión de guion todavía sin aceptar.",
+          "entregable": "Espacio de trabajo asociado a la base aprobada."
+        },
+        {
+          "id": "UJ02-02",
+          "fase": "Preparación",
+          "actor": "R",
+          "click": "Pulsar Asignar fichas a planos",
+          "entrada": "Personajes, presentador, localizaciones, atrezo y looks aceptados.",
+          "decision_sistema": "Confirmar cada relación escena plano asset. Reutilizar una ficha común conserva continuidad sin duplicarla.",
+          "entregable": "Biblioteca y vínculos completos por plano."
+        },
+        {
+          "id": "UJ02-03",
+          "fase": "Preparación",
+          "actor": "R",
+          "click": "Pulsar Configurar copilotos",
+          "entrada": "Directrices de realización, fotografía, arte y otras especialidades necesarias.",
+          "decision_sistema": "Activar solo roles útiles; cada uno tiene responsable y versión de instrucciones. Ningún bot aprueba.",
+          "entregable": "Equipo de copilotos configurado para PROMO01."
+        },
+        {
+          "id": "UJ02-04",
+          "fase": "Preparación",
+          "actor": "POST",
+          "click": "Pulsar Preparar material de trabajo",
+          "entrada": "Fuentes autorizadas y especificaciones del perfil.",
+          "decision_sistema": "Crear proxies y derivados conservando originales. RAW real sigue siendo RAW; IA conserva su formato real.",
+          "entregable": "Medios de trabajo y relación con originales."
+        },
+        {
+          "id": "UJ02-05",
+          "fase": "Imagen",
+          "actor": "R",
+          "click": "Pulsar Preparar imágenes clave",
+          "entrada": "Planos que requieren generación o transformación.",
+          "decision_sistema": "Proponer prompts y referencias con su procedencia. Si una regla entra en conflicto, pedir decisión humana.",
+          "entregable": "Propuesta de keyframes con criterios aplicados."
+        },
+        {
+          "id": "UJ02-06",
+          "fase": "Imagen",
+          "actor": "R y DF",
+          "click": "Pulsar Aprobar imagen clave",
+          "entrada": "Candidato ampliado y versión de ficha y tratamiento.",
+          "decision_sistema": "Aceptar o pedir cambios concretos. Aprobar fotografía no autoriza por sí solo todos los consumos posteriores.",
+          "entregable": "Keyframes aceptados para los planos afectados."
+        },
+        {
+          "id": "UJ02-07",
+          "fase": "Imagen",
+          "actor": "R",
+          "click": "Pulsar Solicitar ajuste",
+          "entrada": "Comentario sobre un candidato rechazado.",
+          "decision_sistema": "Se estima el nuevo intento y conserva el candidato anterior; fuera de la bolsa se solicita autorización.",
+          "entregable": "Revisión propuesta o solicitud de gasto adicional."
+        },
+        {
+          "id": "UJ02-08",
+          "fase": "Imagen",
+          "actor": "DP",
+          "click": "Pulsar Autorizar lote",
+          "entrada": "Planos, proveedor/modelo autorizado, coste estimado, límite y duración.",
+          "decision_sistema": "Confirmar la ejecución concreta. Una alerta de presupuesto o material pendiente bloquea solo ese subconjunto.",
+          "entregable": "Lote autorizado con alcance y techo de gasto."
+        },
+        {
+          "id": "UJ02-09",
+          "fase": "Imagen",
+          "actor": "OP",
+          "click": "Pulsar Generar lote autorizado",
+          "entrada": "Keyframes y parámetros revisados.",
+          "decision_sistema": "La cola muestra progreso, coste y errores por plano. El sistema no convierte un resultado técnico en aprobación creativa.",
+          "entregable": "Candidatos de vídeo y registro de generación."
+        },
+        {
+          "id": "UJ02-10",
+          "fase": "Imagen",
+          "actor": "OP",
+          "click": "Pulsar Reintentar fallidos",
+          "entrada": "Lista de tareas fallidas y consumo confirmado.",
+          "decision_sistema": "Reintentar solo fallos aptos; comprobar si un trabajo ya terminó para evitar doble cargo o duplicados.",
+          "entregable": "Lote recuperado sin repetir los planos completados."
+        },
+        {
+          "id": "UJ02-11",
+          "fase": "Imagen",
+          "actor": "R",
+          "click": "Pulsar Comparar versiones",
+          "entrada": "Candidatos, guion y directrices de cada plano.",
+          "decision_sistema": "Revisar acción, continuidad, duración y artefactos; aceptar, rechazar o solicitar alternativa con motivo.",
+          "entregable": "Selección creativa por plano."
+        },
+        {
+          "id": "UJ02-12",
+          "fase": "Imagen",
+          "actor": "DF",
+          "click": "Pulsar Validar fotografía",
+          "entrada": "Selección de R y observaciones del copiloto.",
+          "decision_sistema": "Confirmar intención visual o marcar desviaciones. Una alerta del bot necesita criterio del profesional.",
+          "entregable": "Selección validada por el DF o tareas de corrección."
+        },
+        {
+          "id": "UJ02-13",
+          "fase": "Imagen",
+          "actor": "R",
+          "click": "Pulsar Aprobar selección de secuencia",
+          "entrada": "Planos revisados, referencias y derechos vigentes.",
+          "decision_sistema": "Cerrar A3 para esa secuencia. Un plano no aprobado conserva el bloqueo de su montaje definitivo.",
+          "entregable": "Selección A3 con versiones exactas."
+        },
+        {
+          "id": "UJ02-14",
+          "fase": "Audio",
+          "actor": "POST",
+          "click": "Pulsar Abrir biblioteca de voces",
+          "entrada": "Narrador y locuciones previstas; voces autorizadas para este proyecto.",
+          "decision_sistema": "Elegir voz existente o solicitar una nueva ficha con condiciones de uso. No heredar permisos de otro cliente.",
+          "entregable": "Reparto vocal de la promo."
+        },
+        {
+          "id": "UJ02-15",
+          "fase": "Audio",
+          "actor": "R",
+          "click": "Pulsar Aprobar muestra de locución",
+          "entrada": "Texto, pronunciación y muestra generada dentro de la bolsa aprobada.",
+          "decision_sistema": "Validar interpretación y texto antes de generar la locución completa. Si cambia el guion, abrir revisión.",
+          "entregable": "Muestra y texto de locución aprobados."
+        },
+        {
+          "id": "UJ02-16",
+          "fase": "Audio",
+          "actor": "POST",
+          "click": "Pulsar Producir audio aprobado",
+          "entrada": "Voz vía ElevenLabs u otro adaptador autorizado; música y SFX con permisos.",
+          "decision_sistema": "Generar o importar los stems y revisar el coste. La mezcla y los derechos siguen sujetos a revisión.",
+          "entregable": "WAV de voz música y SFX identificados."
+        },
+        {
+          "id": "UJ02-17",
+          "fase": "Montaje",
+          "actor": "POST",
+          "click": "Pulsar Crear proyecto y primer montaje",
+          "entrada": "Guion, duraciones, planos A3 y audio seleccionado.",
+          "decision_sistema": "El sistema debe crear un proyecto con secuencia y medios enlazados. El mecanismo Premiere requiere prueba técnica.",
+          "entregable": "Proyecto Premiere y primer corte editable propuestos."
+        },
+        {
+          "id": "UJ02-18",
+          "fase": "Montaje",
+          "actor": "M",
+          "click": "Pulsar Abrir en Premiere",
+          "entrada": "Proyecto creado por CINETIC y medios accesibles.",
+          "decision_sistema": "Verificar apertura y enlaces. Si hay que ensamblar manualmente el primer corte, el requisito no se cumple y se bloquea aceptación.",
+          "entregable": "Primera apertura verificada o incidencia técnica."
+        },
+        {
+          "id": "UJ02-19",
+          "fase": "Montaje",
+          "actor": "M",
+          "click": "Pulsar Guardar como nueva revisión",
+          "entrada": "Ajustes manuales de ritmo, texto, transiciones y sonido en Premiere.",
+          "decision_sistema": "Conservar el primer corte y guardar la revisión del montador sin sobrescritura por agentes.",
+          "entregable": "promo_montaje_v2.prproj y preview de revisión."
+        },
+        {
+          "id": "UJ02-20",
+          "fase": "Montaje",
+          "actor": "POST",
+          "click": "Pulsar Incorporar revisión de montaje",
+          "entrada": "Proyecto o paquete de revisión, preview y medios nuevos.",
+          "decision_sistema": "Verificar versión y enlaces; la integración de cambios debe probarse. No prometer ida y vuelta automática sin evidencia.",
+          "entregable": "Revisión v2 registrada y lista para aprobación."
+        },
+        {
+          "id": "UJ02-21",
+          "fase": "Montaje",
+          "actor": "R y C",
+          "click": "Pulsar Aprobar corte",
+          "entrada": "Preview v2, comentarios por tiempo y alcance de las rondas.",
+          "decision_sistema": "A4 cierra la versión de corte; cambios de estructura posteriores muestran su impacto antes de ejecutarse.",
+          "entregable": "Corte aprobado y lista de cambios cerrada."
+        },
+        {
+          "id": "UJ02-22",
+          "fase": "Acabado",
+          "actor": "POST",
+          "click": "Pulsar Enviar a acabado",
+          "entrada": "Corte aprobado, originales, handles y referencias de color.",
+          "decision_sistema": "Elegir acabado interno previsto o laboratorio externo. Comprobar conformado y medios antes de continuar.",
+          "entregable": "Paquete de VFX color y sonido con referencias."
+        },
+        {
+          "id": "UJ02-23",
+          "fase": "Acabado",
+          "actor": "DF y POST",
+          "click": "Pulsar Aprobar color y sonido",
+          "entrada": "Versiones de etalonaje, mezcla y grafismo, con aprobación técnica y creativa asignada.",
+          "decision_sistema": "Verificar coherencia y especificaciones del encargo; aceptar o devolver incidencias concretas.",
+          "entregable": "Versiones de acabado aprobadas."
+        },
+        {
+          "id": "UJ02-24",
+          "fase": "Entrega",
+          "actor": "POST",
+          "click": "Pulsar Preparar versiones de entrega",
+          "entrada": "Corte y acabado aprobados; piezas 60 s 30 s y 15 s.",
+          "decision_sistema": "Adaptar cada duración con revisión editorial; no recortar automáticamente una pieza aceptada sin validar su nuevo montaje.",
+          "entregable": "Másteres propuestos y proyectos de versiones."
+        },
+        {
+          "id": "UJ02-25",
+          "fase": "Entrega",
+          "actor": "POST",
+          "click": "Pulsar Ejecutar controles de entrega",
+          "entrada": "Perfil del medio, másteres, subtítulos y proyecto editable.",
+          "decision_sistema": "Comprobar imagen, audio, duración, rótulos, medios y apertura. Los umbrales vienen del perfil acordado; QC automático requiere implementación.",
+          "entregable": "Informe QC con incidencias y evidencia de apertura."
+        },
+        {
+          "id": "UJ02-26",
+          "fase": "Entrega",
+          "actor": "R y DP",
+          "click": "Pulsar Aprobar paquete final",
+          "entrada": "Versión aceptada, QC cerrado y alcance comercial.",
+          "decision_sistema": "R valida el resultado; DP autoriza el envío acordado. La vista del cliente excluye tarifas, secretos y notas internas.",
+          "entregable": "A5 y paquete PROMO01_ENTREGA_v1."
+        },
+        {
+          "id": "UJ02-27",
+          "fase": "Entrega",
+          "actor": "DP",
+          "click": "Pulsar Confirmar entrega",
+          "entrada": "Destinatarios, archivos y mensaje revisados.",
+          "decision_sistema": "Una acción explícita envía o publica según integración autorizada y registra el recibo. Preparar no equivale a enviar.",
+          "entregable": "Películas, proyecto Premiere, medios y registro de entrega."
+        }
+      ]
+    },
+    {
+      "id": "UJ03",
+      "titulo": "Drama vertical definición del episodio y continuidad",
+      "responsable": "Realizador con directora de producción y director de postproducción",
+      "inicio": "Serie de ejemplo y guion técnico del episodio disponibles",
+      "fin": "Base de episodio aprobada con canon de serie congelado y plan autorizado",
+      "pasos": [
+        {
+          "id": "UJ03-01",
+          "fase": "Serie",
+          "actor": "R",
+          "click": "Pulsar Nueva serie",
+          "entrada": "Título de ejemplo La llamada equivocada y carpeta editorial.",
+          "decision_sistema": "Crear una serie o elegir una existente. No fusionar bibliotecas de clientes ni convertir un episodio en plantilla global.",
+          "entregable": "Serie DRAMA01 con espacio de episodios."
+        },
+        {
+          "id": "UJ03-02",
+          "fase": "Serie",
+          "actor": "DP",
+          "click": "Seleccionar Crear formato propio",
+          "entrada": "Drama vertical; episodio ilustrativo de 90 s; principal 9:16.",
+          "decision_sistema": "Duplicar una plantilla si ayuda y revisar estructura, gancho y cierre. Es una ampliación propuesta, no V1 acreditada.",
+          "entregable": "Plantilla editorial versionada de drama vertical."
+        },
+        {
+          "id": "UJ03-03",
+          "fase": "Serie",
+          "actor": "POST",
+          "click": "Pulsar Guardar perfiles de salida",
+          "entrada": "Especificaciones de la plataforma, resolución, fps, zonas seguras, audio e idiomas.",
+          "decision_sistema": "Separar estos perfiles del tratamiento artístico. Los valores se acuerdan; no presuponer calidad broadcast por resolución.",
+          "entregable": "Perfil técnico de serie y requisitos por versión."
+        },
+        {
+          "id": "UJ03-04",
+          "fase": "Serie",
+          "actor": "DP",
+          "click": "Pulsar Guardar equipo y aprobaciones",
+          "entrada": "Responsables por serie y episodio, revisores y autorizador de gasto.",
+          "decision_sistema": "Asignar R, DF, POST, M y quien acepta la entrega. Los roles del ejemplo no nombran aprobadores reales.",
+          "entregable": "Matriz de permisos por ámbito."
+        },
+        {
+          "id": "UJ03-05",
+          "fase": "Serie",
+          "actor": "R",
+          "click": "Pulsar Subir biblia de serie",
+          "entrada": "biblia_serie_v1.pdf; arcos, tono, reglas narrativas y personajes.",
+          "decision_sistema": "Extraer una propuesta de canon; señalar dudas y contradicciones para revisión, sin incorporarlas como hechos.",
+          "entregable": "Canon propuesto con fuente documental."
+        },
+        {
+          "id": "UJ03-06",
+          "fase": "Serie",
+          "actor": "R",
+          "click": "Pulsar Aprobar canon base",
+          "entrada": "Fichas y reglas extraídas revisadas.",
+          "decision_sistema": "Elegir qué rasgos son fijos y qué puede variar por escena. Una aprobación de serie no aprueba todos los futuros episodios.",
+          "entregable": "Canon de serie v1."
+        },
+        {
+          "id": "UJ03-07",
+          "fase": "Serie",
+          "actor": "R",
+          "click": "Pulsar Importar fichas y looks",
+          "entrada": "Fichas de personajes, escenarios y vestuario de la serie; referencias opcionales.",
+          "decision_sistema": "Vincular versiones y condiciones de uso. Si faltan imágenes, crear propuestas o buscar referencias para validar.",
+          "entregable": "Biblioteca de continuidad con pendientes visibles."
+        },
+        {
+          "id": "UJ03-08",
+          "fase": "Serie",
+          "actor": "DF",
+          "click": "Pulsar Guardar tratamiento de fotografía",
+          "entrada": "Cámara y óptica de referencia, encuadre vertical, luz y color.",
+          "decision_sistema": "Definir intención y restricciones de composición. La referencia de cámara no acredita captura física.",
+          "entregable": "Tratamiento fotográfico de serie v1."
+        },
+        {
+          "id": "UJ03-09",
+          "fase": "Serie",
+          "actor": "POST",
+          "click": "Pulsar Crear biblioteca de voces",
+          "entrada": "Voz por personaje, idioma, muestra y autorización aplicable.",
+          "decision_sistema": "Elegir voces del catálogo autorizado o proponer nuevas; clonar voz no se da por permitido por disponer de una muestra.",
+          "entregable": "Fichas vocales por proyecto."
+        },
+        {
+          "id": "UJ03-10",
+          "fase": "Episodio",
+          "actor": "R",
+          "click": "Pulsar Nuevo episodio",
+          "entrada": "Identificador E03 y relación con episodios previos.",
+          "decision_sistema": "Elegir la versión de canon que rige E03; no incorporar automáticamente futuras revisiones de la serie.",
+          "entregable": "Episodio E03 con base de continuidad fijada."
+        },
+        {
+          "id": "UJ03-11",
+          "fase": "Episodio",
+          "actor": "R",
+          "click": "Pulsar Subir guion técnico",
+          "entrada": "E03_guion_v1.docx y notas del guionista, si existen.",
+          "decision_sistema": "Extraer escenas, diálogo, acciones y duración. Mantener el guion original y marcar lagunas técnicas.",
+          "entregable": "Guion original y desglose de episodio."
+        },
+        {
+          "id": "UJ03-12",
+          "fase": "Episodio",
+          "actor": "R",
+          "click": "Pulsar Confirmar desglose",
+          "entrada": "Tres escenas de ejemplo y sus beats narrativos.",
+          "decision_sistema": "Corregir saltos, tiempos, intención y cobertura. Una propuesta creativa nueva se identifica y solicita validación.",
+          "entregable": "Desglose E03 v1 revisado."
+        },
+        {
+          "id": "UJ03-13",
+          "fase": "Episodio",
+          "actor": "DP",
+          "click": "Pulsar Añadir materiales y permisos",
+          "entrada": "Carpeta de rodaje/fotos/documentos y listado de derechos, o declarar que no hay material utilizable.",
+          "decision_sistema": "Inventariar lo que existe. Distinguir referencia, reutilización en plano final y transformación permitida.",
+          "entregable": "Inventario y matriz de usos de E03."
+        },
+        {
+          "id": "UJ03-14",
+          "fase": "Continuidad",
+          "actor": "R",
+          "click": "Pulsar Asociar estado de entrada",
+          "entrada": "Estado aceptado al final de E02, si está disponible.",
+          "decision_sistema": "Revisar ropa, objetos, localización, hora y conocimiento de personajes. Si falta E02 aprobado, registrar la incertidumbre.",
+          "entregable": "Estado narrativo y visual inicial de E03."
+        },
+        {
+          "id": "UJ03-15",
+          "fase": "Continuidad",
+          "actor": "R",
+          "click": "Pulsar Resolver alertas de continuidad",
+          "entrada": "Contradicciones entre guion, canon y estado anterior.",
+          "decision_sistema": "Elegir corregir, pedir aclaración o autorizar una excepción narrativa; justificarla. El copiloto no decide la excepción.",
+          "entregable": "Alertas resueltas o bloqueos identificados."
+        },
+        {
+          "id": "UJ03-16",
+          "fase": "Continuidad",
+          "actor": "R",
+          "click": "Pulsar Configurar copilotos del episodio",
+          "entrada": "Directrices de realización, DF, vestuario y maquillaje heredables solo con aceptación.",
+          "decision_sistema": "Seleccionar versiones aplicables a E03 y sus tareas. Desactivar especialidades que no aportan al encargo.",
+          "entregable": "Directrices efectivas del episodio."
+        },
+        {
+          "id": "UJ03-17",
+          "fase": "Plan",
+          "actor": "R",
+          "click": "Pulsar Proponer cobertura vertical",
+          "entrada": "Desglose, reglas, fichas y restricciones de encuadre.",
+          "decision_sistema": "Proponer planos, duración y técnica por escena; justificar cobertura de diálogo, reacciones, gancho y cierre.",
+          "entregable": "Plan de planos y alternativas de E03."
+        },
+        {
+          "id": "UJ03-18",
+          "fase": "Plan",
+          "actor": "R",
+          "click": "Pulsar Revisar plan por escena",
+          "entrada": "Alternativas de material existente, transformación, rodaje o IA.",
+          "decision_sistema": "Elegir la vía de cada plano y comprobar que cabe en 90 s sin perder intención. El número de planos es una propuesta.",
+          "entregable": "Plan editorial y técnico del episodio."
+        },
+        {
+          "id": "UJ03-19",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Guardar objetivo de producción",
+          "entrada": "Coste objetivo de E03, horas, entrega, contingencia y rondas.",
+          "decision_sistema": "Distinguir consumo por episodio y coste de preparar la serie. No repartir costes de forma oculta.",
+          "entregable": "Objetivo y límites del episodio."
+        },
+        {
+          "id": "UJ03-20",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Calcular viabilidad del episodio",
+          "entrada": "Plan, tarifa humana, modelos autorizados, voces, derechos y revisiones.",
+          "decision_sistema": "Mostrar rango de coste y calendario con dependencias. El modo 100% IA puede requerir preparación; no inventa rodaje.",
+          "entregable": "Presupuesto y calendario propuestos para E03."
+        },
+        {
+          "id": "UJ03-21",
+          "fase": "Plan",
+          "actor": "POST",
+          "click": "Pulsar Revisar viabilidad técnica",
+          "entrada": "Plan de diálogo, audio, sincronía labial, fuentes y montaje.",
+          "decision_sistema": "Identificar riesgos y pruebas necesarias. Si una función no está resuelta, registrar bloqueo y alternativa revisable.",
+          "entregable": "Informe técnico de preproducción."
+        },
+        {
+          "id": "UJ03-22",
+          "fase": "Plan",
+          "actor": "DP",
+          "click": "Pulsar Autorizar muestras",
+          "entrada": "Bolsa limitada para probar rostros, encuadre, voz y sincronía.",
+          "decision_sistema": "Definir muestras representativas y gasto máximo. Ningún bot puede ampliar esa autorización.",
+          "entregable": "Plan de pruebas acotado y autorizado."
+        },
+        {
+          "id": "UJ03-23",
+          "fase": "Visual",
+          "actor": "R y DF",
+          "click": "Pulsar Revisar muestras del episodio",
+          "entrada": "Imágenes clave y muestras de interpretación creadas con la bolsa.",
+          "decision_sistema": "Aceptar o devolver rostro, acting, encuadre, luz y voces antes de producir en volumen.",
+          "entregable": "Tratamiento visual y vocal de E03 para aprobación."
+        },
+        {
+          "id": "UJ03-24",
+          "fase": "Visual",
+          "actor": "DP",
+          "click": "Pulsar Elegir revisión de preproducción",
+          "entrada": "Activar PPM del episodio o revisión abreviada del paquete.",
+          "decision_sistema": "El canon aprobado se enlaza; solo cambios y decisiones nuevas requieren el cierre aplicable. No omitir revisiones pendientes.",
+          "entregable": "Agenda de revisión con apartados aplicables."
+        },
+        {
+          "id": "UJ03-25",
+          "fase": "Visual",
+          "actor": "R y aprobador",
+          "click": "Pulsar Aprobar base del episodio",
+          "entrada": "Guion, canon, muestras, voces y variantes exactas.",
+          "decision_sistema": "Cerrar A2 para ese alcance o pedir cambios. Aceptar el cierre narrativo no equivale a aceptar una película no producida.",
+          "entregable": "Base creativa E03 aprobada."
+        },
+        {
+          "id": "UJ03-26",
+          "fase": "Visual",
+          "actor": "DP",
+          "click": "Pulsar Autorizar ejecución del episodio",
+          "entrada": "Presupuesto A1, base A2 y condiciones de rodaje o IA.",
+          "decision_sistema": "Liberar solo trabajo apto y aprobado. Si el coste supera el objetivo, volver al plan antes de ejecutar.",
+          "entregable": "E03_BASE_v1 y relevo a UJ04."
+        }
+      ]
+    },
+    {
+      "id": "UJ04",
+      "titulo": "Drama vertical producción postproducción y entrega del episodio",
+      "responsable": "Director de postproducción con realización producción y montaje",
+      "inicio": "E03_BASE_v1 aprobado con canon y presupuesto fijados",
+      "fin": "Episodio vertical entregado y continuidad de salida aceptada para la serie",
+      "pasos": [
+        {
+          "id": "UJ04-01",
+          "fase": "Preparación",
+          "actor": "POST",
+          "click": "Pulsar Abrir E03_BASE_v1",
+          "entrada": "Guion, plan, canon, muestras y autorizaciones de UJ03.",
+          "decision_sistema": "Verificar que todas las dependencias del lote usan la misma base. Una revisión nueva no sustituye la anterior sin aviso.",
+          "entregable": "Tablero de E03 con versión de trabajo identificada."
+        },
+        {
+          "id": "UJ04-02",
+          "fase": "Preparación",
+          "actor": "POST",
+          "click": "Pulsar Verificar medios y referencias",
+          "entrada": "Originales y derivados, fichas, looks, voces y permisos vigentes.",
+          "decision_sistema": "Detectar faltantes, caducidades y archivos dañados. Bloquear los planos afectados; mantener el resto independiente.",
+          "entregable": "Inventario técnico con incidencias accionables."
+        },
+        {
+          "id": "UJ04-03",
+          "fase": "Audio",
+          "actor": "R",
+          "click": "Pulsar Confirmar interpretación de diálogo",
+          "entrada": "Texto aprobado, intención, pronunciación y voz por personaje.",
+          "decision_sistema": "Ajustar indicaciones sin cambiar el sentido del guion. Si se propone texto nuevo, pedir revisión antes de producirlo.",
+          "entregable": "Guion de voz con direcciones de interpretación."
+        },
+        {
+          "id": "UJ04-04",
+          "fase": "Audio",
+          "actor": "POST",
+          "click": "Pulsar Generar diálogo aprobado",
+          "entrada": "Voz autorizada de la biblioteca de E03; opciones y coste del adaptador ElevenLabs.",
+          "decision_sistema": "Ejecutar dentro de la bolsa y registrar versión de texto, voz, proveedor y consumo.",
+          "entregable": "Tomas de voz WAV por intervención."
+        },
+        {
+          "id": "UJ04-05",
+          "fase": "Audio",
+          "actor": "R",
+          "click": "Pulsar Seleccionar tomas de voz",
+          "entrada": "Alternativas de interpretación y su duración.",
+          "decision_sistema": "Escuchar, aceptar o rechazar con motivo. La toma elegida orienta duración de plano y sincronía.",
+          "entregable": "Pista de diálogo seleccionada y versión cerrada."
+        },
+        {
+          "id": "UJ04-06",
+          "fase": "Imagen",
+          "actor": "R",
+          "click": "Pulsar Revisar keyframes de escena",
+          "entrada": "Fichas, looks y composición 9:16 aplicables a E03.",
+          "decision_sistema": "Comprobar rostros, vestuario, objetos y espacio para rótulos. No recortar después una imagen aprobada sin revisar el efecto.",
+          "entregable": "Keyframes de escena pendientes o aceptados."
+        },
+        {
+          "id": "UJ04-07",
+          "fase": "Imagen",
+          "actor": "DF",
+          "click": "Pulsar Validar luz y encuadre",
+          "entrada": "Candidatos de imagen y tratamiento de serie.",
+          "decision_sistema": "Revisar coherencia por escena; aceptar una excepción si procede, con motivo y ámbito de episodio.",
+          "entregable": "Keyframes validados por DF y trazabilidad del look."
+        },
+        {
+          "id": "UJ04-08",
+          "fase": "Imagen",
+          "actor": "DP",
+          "click": "Pulsar Autorizar lote de planos",
+          "entrada": "Lista de planos y acciones de transformación o generación con estimación.",
+          "decision_sistema": "Aprobar coste y alcance; si hace falta nueva captura real, abrir tarea de rodaje y conservar sus originales.",
+          "entregable": "Lote de ejecución autorizado para E03."
+        },
+        {
+          "id": "UJ04-09",
+          "fase": "Imagen",
+          "actor": "OP",
+          "click": "Pulsar Generar planos del lote",
+          "entrada": "Keyframes aprobados, duración, diálogo y parámetros revisados.",
+          "decision_sistema": "Mostrar progreso y candidatos por plano. Sincronía labial y continuidad deben revisarse, no darse por resueltas.",
+          "entregable": "Tomas de vídeo con registro por generación."
+        },
+        {
+          "id": "UJ04-10",
+          "fase": "Imagen",
+          "actor": "R",
+          "click": "Pulsar Revisar toma con audio",
+          "entrada": "Candidato ampliado en reproducción normal y por fotograma.",
+          "decision_sistema": "Revisar acting, acción, sincronía, manos, miradas y continuidad. Aceptar o devolver con comentario ligado al tiempo.",
+          "entregable": "Toma seleccionada o solicitud de corrección."
+        },
+        {
+          "id": "UJ04-11",
+          "fase": "Imagen",
+          "actor": "POST",
+          "click": "Pulsar Preparar corrección acotada",
+          "entrada": "Defecto señalado y propuesta de regeneración, transformación o solución editorial.",
+          "decision_sistema": "Conservar tomas aceptadas. Estimar coste nuevo y pedir autorización si afecta la bolsa o una base aprobada.",
+          "entregable": "Plan de corrección y dependencias afectadas."
+        },
+        {
+          "id": "UJ04-12",
+          "fase": "Imagen",
+          "actor": "R y DF",
+          "click": "Pulsar Aprobar selección de escena",
+          "entrada": "Versiones corregidas y verificadas.",
+          "decision_sistema": "Cerrar A3 por escena; una aprobación solo cubre las versiones indicadas y no los candidatos futuros.",
+          "entregable": "Selección de planos E03 para montaje."
+        },
+        {
+          "id": "UJ04-13",
+          "fase": "Montaje",
+          "actor": "POST",
+          "click": "Pulsar Crear proyecto y primer montaje",
+          "entrada": "Orden de guion, planos A3, diálogo y duraciones aprobadas.",
+          "decision_sistema": "Crear secuencia vertical y proyecto con medios enlazados. Debe poder abrirse ya montado; mecanismo técnico por validar.",
+          "entregable": "E03_primer_corte_v1.prproj y preview."
+        },
+        {
+          "id": "UJ04-14",
+          "fase": "Montaje",
+          "actor": "M",
+          "click": "Pulsar Abrir proyecto en Premiere",
+          "entrada": "Proyecto generado y medios del servidor accesibles desde el puesto de edición.",
+          "decision_sistema": "Verificar enlaces, duración, relación de aspecto y audio. Un XML que obligue a ensamblar manualmente no satisface el requisito.",
+          "entregable": "Apertura verificada o incidencia bloqueante."
+        },
+        {
+          "id": "UJ04-15",
+          "fase": "Montaje",
+          "actor": "M",
+          "click": "Pulsar Guardar revisión de montaje",
+          "entrada": "Depuración humana de pausas, miradas, reacciones, ritmo y cliffhanger.",
+          "decision_sistema": "Guardar v2 y conservar v1. Los agentes no sobrescriben el corte ni agregan planos por su cuenta.",
+          "entregable": "E03_montaje_v2.prproj y preview."
+        },
+        {
+          "id": "UJ04-16",
+          "fase": "Montaje",
+          "actor": "POST",
+          "click": "Pulsar Registrar revisión de Premiere",
+          "entrada": "Proyecto o paquete de revisión, preview y medios nuevos.",
+          "decision_sistema": "Identificar versión, cambios y posibles enlaces rotos. El mecanismo de intercambio requiere prueba; no inferir sincronización automática.",
+          "entregable": "Revisión v2 registrada en el episodio."
+        },
+        {
+          "id": "UJ04-17",
+          "fase": "Montaje",
+          "actor": "R",
+          "click": "Pulsar Solicitar revisión editorial",
+          "entrada": "Corte v2 y comentarios por tiempo.",
+          "decision_sistema": "Pedir aprobación al responsable asignado; si se cambia estructura, mostrar coste y dependencias antes de ejecutar.",
+          "entregable": "Paquete de revisión de corte."
+        },
+        {
+          "id": "UJ04-18",
+          "fase": "Montaje",
+          "actor": "Aprobador editorial",
+          "click": "Pulsar Aprobar corte del episodio",
+          "entrada": "Versión exacta y resolución de comentarios.",
+          "decision_sistema": "Cerrar A4 para montaje. Un rechazo vuelve a M con tareas concretas y las autorizaciones de cambio pertinentes.",
+          "entregable": "Corte E03 aprobado para acabado."
+        },
+        {
+          "id": "UJ04-19",
+          "fase": "Acabado",
+          "actor": "POST",
+          "click": "Pulsar Preparar conformado y audio",
+          "entrada": "Corte aprobado, originales, stems, grafismos, handles y notas.",
+          "decision_sistema": "Verificar correspondencia de medios y conservar formato/color real. Una conversión a EXR no crea RAW de sensor.",
+          "entregable": "Paquete de acabado verificable."
+        },
+        {
+          "id": "UJ04-20",
+          "fase": "Acabado",
+          "actor": "DF",
+          "click": "Pulsar Elegir ruta de color",
+          "entrada": "Tratamiento, fuentes y referencias aprobadas.",
+          "decision_sistema": "Elegir herramienta interna prevista o laboratorio. Registrar el intercambio y el retorno sin sustituir los originales.",
+          "entregable": "Versión de color pendiente de aceptación."
+        },
+        {
+          "id": "UJ04-21",
+          "fase": "Acabado",
+          "actor": "POST y DF",
+          "click": "Pulsar Aprobar acabado",
+          "entrada": "Mezcla, color, VFX y grafismos revisados por los responsables asignados.",
+          "decision_sistema": "Validar creación y técnica; devolver incidencias con referencia temporal y versión.",
+          "entregable": "Acabado E03 aprobado."
+        },
+        {
+          "id": "UJ04-22",
+          "fase": "Entrega",
+          "actor": "POST",
+          "click": "Pulsar Preparar subtítulos y versiones",
+          "entrada": "Idiomas aprobados y perfil 9:16; subtítulos, texto incrustado o versiones limpias según encargo.",
+          "decision_sistema": "Revisar texto, sincronía y zonas seguras. Cada adaptación cambia el paquete y requiere su revisión.",
+          "entregable": "Másteres propuestos, SRT/VTT y versiones limpias si se pidieron."
+        },
+        {
+          "id": "UJ04-23",
+          "fase": "Entrega",
+          "actor": "POST",
+          "click": "Pulsar Ejecutar QC y prueba de apertura",
+          "entrada": "Perfil técnico, película, proyecto editable y medios.",
+          "decision_sistema": "Verificar imagen, audio, títulos, duración, subtítulos y enlaces. Registrar resultados y fallos; no equiparar resolución con conformidad.",
+          "entregable": "Informe QC y evidencia de reapertura del proyecto."
+        },
+        {
+          "id": "UJ04-24",
+          "fase": "Entrega",
+          "actor": "R",
+          "click": "Pulsar Confirmar continuidad de salida",
+          "entrada": "Estado final de personajes, ropa, objetos, lugar y tiempo al cerrar E03.",
+          "decision_sistema": "Aceptar la ficha de salida y proponer lo que puede usarse en E04. No modificar el canon de serie de forma automática.",
+          "entregable": "E03_ESTADO_SALIDA_v1 y cambios propuestos al canon."
+        },
+        {
+          "id": "UJ04-25",
+          "fase": "Entrega",
+          "actor": "DP y aprobador",
+          "click": "Pulsar Aprobar entrega del episodio",
+          "entrada": "Máster, QC cerrado, proyecto, derechos y revisiones resueltas.",
+          "decision_sistema": "Cerrar A5 para la versión exacta. La aprobación de E03 no libera generación de E04.",
+          "entregable": "E03_ENTREGA_v1 y autorización de distribución."
+        },
+        {
+          "id": "UJ04-26",
+          "fase": "Entrega",
+          "actor": "DP",
+          "click": "Pulsar Confirmar envío del paquete",
+          "entrada": "Destinatarios y archivos revisados.",
+          "decision_sistema": "Envío explícito según integración autorizada; registrar entrega. Cualquier publicación en plataforma necesita su alcance asignado.",
+          "entregable": "Película final, editable, medios, documentos y recibo."
+        }
+      ]
+    }
+  ]
+}

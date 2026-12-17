@@ -1,0 +1,166 @@
+{
+  "fecha": "2026-12-03",
+  "imagenes": [
+    {
+      "id": "CEL-01",
+      "original": "assets/celuloide/originales/celuloide-01.png",
+      "derivado": "assets/celuloide/web/celuloide-01.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_SFjmUt/Captura de pantalla 2026-12-03 a las 21.49.13.png",
+      "width": 3024,
+      "height": 1020,
+      "bytes": 2143611,
+      "sha256": "6e5b928c093ef55d14aab896f2fbb9324d328114acac5a340b1227e49539f084",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-02",
+      "original": "assets/celuloide/originales/celuloide-02.png",
+      "derivado": "assets/celuloide/web/celuloide-02.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_zebWQc/Captura de pantalla 2026-12-03 a las 21.50.11.png",
+      "width": 3020,
+      "height": 866,
+      "bytes": 3311274,
+      "sha256": "d577ea875a04a3681f31dd609b8331d7e8deba79c445d75dd1c894c7348a3941",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-03",
+      "original": "assets/celuloide/originales/celuloide-03.png",
+      "derivado": "assets/celuloide/web/celuloide-03.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_vXl4wb/Captura de pantalla 2026-12-03 a las 21.50.37.png",
+      "width": 2992,
+      "height": 394,
+      "bytes": 1412606,
+      "sha256": "2f12b621f1530c6ba891126a4e9bee0983d6ea67c520d787301806f2367319c4",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-04",
+      "original": "assets/celuloide/originales/celuloide-04.png",
+      "derivado": "assets/celuloide/web/celuloide-04.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_TayuK4/Captura de pantalla 2026-12-03 a las 21.51.01.png",
+      "width": 3024,
+      "height": 822,
+      "bytes": 2358321,
+      "sha256": "f1e8164c3e8675b5086c4a30159d94cd9829247c312918ff491f2f4bd1266a66",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-05",
+      "original": "assets/celuloide/originales/celuloide-05.png",
+      "derivado": "assets/celuloide/web/celuloide-05.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_KeBdQq/Captura de pantalla 2026-12-03 a las 21.51.33.png",
+      "width": 3024,
+      "height": 760,
+      "bytes": 2268082,
+      "sha256": "ddd743d7b80b3e2bdf5a4a58f0621ecc5bcb3dccccee6604b3aec26fe81ad7c2",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-06",
+      "original": "assets/celuloide/originales/celuloide-06.png",
+      "derivado": "assets/celuloide/web/celuloide-06.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_RUZAiR/Captura de pantalla 2026-12-03 a las 21.52.01.png",
+      "width": 3024,
+      "height": 974,
+      "bytes": 1745535,
+      "sha256": "973ed01d26a611d2ef3a3ad728be32974df33f9cafe7bef2c68fee8bc7b0f528",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-07",
+      "original": "assets/celuloide/originales/celuloide-07.png",
+      "derivado": "assets/celuloide/web/celuloide-07.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_2F6G9V/Captura de pantalla 2026-12-03 a las 21.52.24.png",
+      "width": 3024,
+      "height": 560,
+      "bytes": 1700072,
+      "sha256": "c562fbc98f3bbd282d4d90892dcac42239d23269bcca05f64900be4f8cd66d6f",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-08",
+      "original": "assets/celuloide/originales/celuloide-08.png",
+      "derivado": "assets/celuloide/web/celuloide-08.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_LchU7q/Captura de pantalla 2026-12-03 a las 21.52.42.png",
+      "width": 3002,
+      "height": 912,
+      "bytes": 5071493,
+      "sha256": "99b95bf9cd1de3eba907d46dd8b3095646c61005a28461797f4afa00c3054c93",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-09",
+      "original": "assets/celuloide/originales/celuloide-09.png",
+      "derivado": "assets/celuloide/web/celuloide-09.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_BT4pK9/Captura de pantalla 2026-12-03 a las 21.53.04.png",
+      "width": 3024,
+      "height": 812,
+      "bytes": 2513438,
+      "sha256": "b247d05c1271eac56bf6ae5825a70cd117dc5be2efb09bb1e94d9a448abf791d",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    },
+    {
+      "id": "CEL-10",
+      "original": "assets/celuloide/originales/celuloide-10.png",
+      "derivado": "assets/celuloide/web/celuloide-10.webp",
+      "fuente": "/var/folders/jn/_lkgqmq17z5c40mt8pkxghpm0000gn/T/TemporaryItems/NSIRD_screencaptureui_sfT3m4/Captura de pantalla 2026-12-03 a las 21.54.44.png",
+      "width": 3024,
+      "height": 680,
+      "bytes": 3137336,
+      "sha256": "2d9db537da58c20d5715029efe5775528aa9f7180e36b846e20f72a73e778686",
+      "uso": [
+        "banner",
+        "separador",
+        "panel de imagen"
+      ],
+      "estado": "Aportado por el propietario para el diseño; no se atribuye autoría ni origen fotográfico no confirmados."
+    }
+  ],
+  "regla": "Conservar originales. Derivados WebP para interfaz, recorte de presentación mediante object-fit. No colocar bajo tablas, formularios o estados críticos."
+}

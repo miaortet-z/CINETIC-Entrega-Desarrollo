@@ -1,0 +1,174 @@
+{
+  "fecha": "2026-12-04",
+  "metodo": "Documentación oficial, sin pruebas de cuenta de competidores; no documentado no equivale a inexistente. CINETIC separa origen probado, demo y requisitos 5.0.",
+  "fuentes": [
+    [
+      "Magnific",
+      [
+        [
+          "Cambio de marca",
+          "https://www.magnific.com/blog/freepik-is-now-magnific/"
+        ],
+        [
+          "Spaces",
+          "https://www.magnific.com/spaces"
+        ],
+        [
+          "Agentes y subagentes",
+          "https://www.magnific.com/ai/docs/custom-agents"
+        ],
+        [
+          "Plugin Premiere",
+          "https://www.magnific.com/ai/docs/adobe-premiere-pro-plugin"
+        ],
+        [
+          "Metadatos y Lineage",
+          "https://www.magnific.com/ai/docs/metadata-export-lineage"
+        ],
+        [
+          "Timeline y color",
+          "https://www.magnific.com/ai/docs/video-project-editor"
+        ]
+      ]
+    ],
+    [
+      "LTX Studio",
+      [
+        [
+          "Guion, Elements y vídeo",
+          "https://help.ltx.io/hc/en-us/p/ltx-studio"
+        ],
+        [
+          "Exportación XML",
+          "https://ltx.io/blog/video-production-process-guide"
+        ]
+      ]
+    ],
+    [
+      "Higgsfield",
+      [
+        [
+          "Cinema Studio y AI Director",
+          "https://higgsfield.ai/creator-hub/help-center/tools/how-do-i-use-cinema-studio"
+        ],
+        [
+          "Modelos y colaboración",
+          "https://higgsfield.ai/cinematic-video-generator"
+        ]
+      ]
+    ],
+    [
+      "Katalist",
+      [
+        [
+          "Story Canvas y assets",
+          "https://help.katalist.ai/en/articles/16298583-how-to-build-your-storyboard-and-videos-in-story-canvas"
+        ],
+        [
+          "Exportación XML",
+          "https://help.katalist.ai/en/articles/11785146-how-to-export-a-katalist-project-for-adobe-premiere-pro"
+        ],
+        [
+          "Modelos, montaje y revisión",
+          "https://help.katalist.ai/en/articles/10643422-how-to-make-complete-ai-videos-with-katalist-full-tutorial"
+        ]
+      ]
+    ],
+    [
+      "Kitsu",
+      [
+        [
+          "Estructura y API",
+          "https://dev.kitsu.cloud/start-here/why-kitsu"
+        ],
+        [
+          "Presupuesto y horas",
+          "https://kitsu.cg-wire.com/guides/tracking-reporting/"
+        ],
+        [
+          "Revisiones y aprobaciones",
+          "https://kitsu.cg-wire.com/guides/review-publishing/review/"
+        ]
+      ]
+    ]
+  ],
+  "filas": [
+    [
+      "Guion y generación",
+      [
+        "<em>Probado</em>Guion técnico → planos IA.",
+        "Agentes, modelos y flujos en Spaces.",
+        "Guion → storyboard → vídeo y timeline.",
+        "AI Director desglosa el guion en planos.",
+        "Guion → Story Canvas → vídeo.",
+        "Organiza planos y tareas; generación externa."
+      ]
+    ],
+    [
+      "Biblioteca y continuidad",
+      [
+        "<em>Probado</em>Fichas, looks y relaciones escena–plano–asset.",
+        "Memoria de proyecto, referencias y Lineage.",
+        "Elements reutilizables entre planos.",
+        "Elements: personajes, lugares y atrezo.",
+        "Personajes y localizaciones vinculados a frames.",
+        "Assets, planos, versiones y desglose."
+      ]
+    ],
+    [
+      "Agentes con directrices",
+      [
+        "<em class=\"planned\">Previsto 5.0</em>Copilotos por oficio bajo autoridad humana.",
+        "Agentes propios, instrucciones y subagentes.",
+        "ND: equipo de copilotos por oficio.",
+        "AI Director con revisión antes de generar.",
+        "Asistente de guion; equipo por oficio ND.",
+        "API y bots de automatización."
+      ]
+    ],
+    [
+      "Tiempo, coste y aprobaciones",
+      [
+        "<em class=\"planned\">Previsto 5.0</em>Estimador demo. Plan y PPM previstos.",
+        "Autonomía y autorización de créditos.",
+        "Créditos, colaboración y previews compartidas.",
+        "Créditos y colaboración en proyectos.",
+        "Créditos y revisión de escenas.",
+        "Calendario, horas, presupuesto y revisiones."
+      ]
+    ],
+    [
+      "Premiere y montaje editable",
+      [
+        "<em class=\"planned\">Previsto 5.0</em>Proyecto y primer montaje; mecanismo por validar.",
+        "Plugin de generación y assets en Premiere.",
+        "Exportación XML + medios para Premiere/Resolve.",
+        "ND: intercambio editable con Premiere.",
+        "ZIP con XML y medios; abre la secuencia.",
+        "Seguimiento y API; no es un montador."
+      ]
+    ],
+    [
+      "Fotografía y color",
+      [
+        "<em class=\"planned\">Previsto 5.0</em>Guía de cámara/óptica, fuentes y laboratorio.",
+        "Color por clip, relight y upscaling.",
+        "Control visual, edición y acabado externo.",
+        "Cámara, óptica, diafragma y color grading.",
+        "Edición de frames y salida a NLE.",
+        "Revisión de versiones y previews."
+      ]
+    ],
+    [
+      "Modelos y despliegue",
+      [
+        "<em class=\"planned\">Previsto 5.0</em>Servidor local y APIs intercambiables.",
+        "Multimodelo dentro de su plataforma.",
+        "Studio online; Desktop es otro producto.",
+        "Multimodelo dentro de Higgsfield.",
+        "Varios modelos dentro de Katalist.",
+        "Autohospedable, abierto y extensible."
+      ]
+    ]
+  ]
+}

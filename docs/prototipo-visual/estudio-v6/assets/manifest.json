@@ -1,0 +1,50 @@
+{
+  "fecha": "2026-12-04",
+  "assets": [
+    {
+      "file": "docs/prototipo-visual/estudio-v6/assets/arri-alexa-35.jpg",
+      "web": "docs/prototipo-visual/estudio-v6/assets/arri-alexa-35.webp",
+      "url": "https://www.arri.com/resource/image/272580/portrait_ratio1x1_48/432/638/6dfeae11421f540fe9888415aeff330c/1A74FEF240F421078FCD031B0A48EA27/alexa-35-body-lpl-mount-front.jpg",
+      "page": "https://www.arri.com/en/cine-systems/cine-cameras/legacy-cine-cameras/alexa-35",
+      "sha256": "1cfaf993c961a34e4bd61bf8a41f24a845defb6853d4e83074ab9239e787730b",
+      "usage": "Fotografía de catálogo del fabricante, para referencia visual de equipo; no aval ni integración de dispositivo."
+    },
+    {
+      "file": "docs/prototipo-visual/estudio-v6/assets/arri-mini-lf.jpg",
+      "web": "docs/prototipo-visual/estudio-v6/assets/arri-mini-lf.webp",
+      "url": "https://www.arri.com/resource/image/302560/portrait_ratio1x1_48/432/638/a542082c655505959d7623e57d0eb1c7/C0BEBBA96F91EB92B546AAA6C4CB9CFF/alexa-mini-lf-front-white.jpg",
+      "page": "https://www.arri.com/en/cine-systems/cine-cameras/alexa-mini-lf",
+      "sha256": "509228c58b6ca03466bdbef1399e1f55f9f909f8465b44024dc5eae76523281a",
+      "usage": "Fotografía de catálogo del fabricante, para referencia visual de equipo; no aval ni integración de dispositivo."
+    },
+    {
+      "file": "docs/prototipo-visual/estudio-v6/assets/cooke-s4i-25.png",
+      "web": "docs/prototipo-visual/estudio-v6/assets/cooke-s4i-25.webp",
+      "url": "https://cookeoptics.com/wp-content/uploads/2021/12/Cooke_S4i-25_10@300_220521-938x750.png",
+      "page": "https://cookeoptics.com/lens/s4-i-prime/",
+      "sha256": "49bc575b5e443609c81a0a29b4fe2f70228261a695e573b93592671485707dfe",
+      "usage": "Fotografía de catálogo del fabricante, para referencia visual de equipo; no aval ni integración de dispositivo."
+    },
+    {
+      "file": "docs/prototipo-visual/estudio-v6/assets/cooke-s4i-35.png",
+      "web": "docs/prototipo-visual/estudio-v6/assets/cooke-s4i-35.webp",
+      "url": "https://cookeoptics.com/wp-content/uploads/2021/12/Cooke_S4i-35_10@300_220521-938x750.png",
+      "page": "https://cookeoptics.com/lens/s4-i-prime/",
+      "sha256": "b7fea7cb66a76ac4c7b915fd95fe592bf88e2fae32b397125bcf9376b64badb4",
+      "usage": "Fotografía de catálogo del fabricante, para referencia visual de equipo; no aval ni integración de dispositivo."
+    },
+    {
+      "file": "docs/prototipo-visual/estudio-v6/assets/cooke-s4i-50.png",
+      "web": "docs/prototipo-visual/estudio-v6/assets/cooke-s4i-50.webp",
+      "url": "https://cookeoptics.com/wp-content/uploads/2021/12/Cooke_S4i-50_10@300_220521-938x750.png",
+      "page": "https://cookeoptics.com/lens/s4-i-prime/",
+      "sha256": "5aac1b52443f12b1b8a838e6568c167d614743b655fb817ee1f4fc24bd90ac39",
+      "usage": "Fotografía de catálogo del fabricante, para referencia visual de equipo; no aval ni integración de dispositivo."
+    }
+  ],
+  "illustration": {
+    "file": "docs/prototipo-visual/estudio-v6/assets/equipo-isometrico-ia.png",
+    "type": "Ilustración IA genérica, no fotografía de modelos concretos. Tool integrado de generación.",
+    "prompt": "Cámara de cine digital, dos ópticas físicas y superficie de etalonaje; isométrico de producto fotorealista, grafito/verde/cobre, fondo transparente, sin marcas ni texto."
+  }
+}

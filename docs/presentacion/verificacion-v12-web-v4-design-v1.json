@@ -1,0 +1,55 @@
+{
+  "fecha": "2026-12-03",
+  "pptx": {
+    "file": "output/presentations/CINETIC-AI-Venta-Productoras-v12.pptx",
+    "sha256": "298bc257538beea324c7945460409c096af55c77421ccb30dcf04f676f3d5154",
+    "slides": 7,
+    "slides_conservadas_de_v11": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+    ],
+    "medios_originales_conservados": true,
+    "validacion": "pass",
+    "reproduccion_nativa": "No se repite la prueba de PowerPoint en esta entrega; vídeos preservados byte a byte."
+  },
+  "presentacion_html": {
+    "file": "output/presentations/CINETIC-AI-Presentacion-Interactiva-v4.html",
+    "sha256": "aed4302cec8d44e6971ceec886351ce0f2b48283f28f57952afe984056506c93",
+    "bytes": 64402934,
+    "vistas_relacion": 3,
+    "pasos_recorrido": 4,
+    "duracion_paso_s": 8,
+    "portable": "recursos incrustados y lógica idéntica a fuente; no apertura file:// observada",
+    "browser": [
+      "Selección del camión: dos vínculos a P001 y P008",
+      "Tabs y pasos manuales funcionan",
+      "Recorrido avanza de mapa a ficha",
+      "Vista ampliada completa a 1440×1000",
+      "Imagen a tamaño real de 3200 px",
+      "Vídeo de herramienta 24 s, readyState 4, reproducción y pausa observadas, velocidad 0.5x",
+      "Sin desbordamiento de página en 390 y 1440 px",
+      "Escape cierra y devuelve el contenido a la página"
+    ],
+    "foco_tras_cierre": "Retorno programado; el foco no se confirmó en la inspección. Revisar durante validación de accesibilidad."
+  },
+  "design_system": {
+    "version": "1.0-draft",
+    "layouts": 10,
+    "iconos": 30,
+    "robots": 8,
+    "componentes_documentados": 38,
+    "pares_contraste": 9,
+    "AA_pares_declarados": true,
+    "browser": [
+      "Diez layouts seleccionables sin desbordamiento a 1440 px",
+      "Layout copilotos ampliado",
+      "Sin imágenes ausentes",
+      "Sin desbordamiento de página a 390 px"
+    ],
+    "limite": "No auditoría completa de accesibilidad ni validación de usuarios. No aplicación conectada."
+  }
+}

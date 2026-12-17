@@ -1,0 +1,59 @@
+{
+  "metodo": "luminancia relativa sRGB, contraste WCAG; pares especificados, no auditoría integral",
+  "pares": [
+    {
+      "texto": "ink",
+      "fondo": "canvas",
+      "ratio": 11.64,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "muted",
+      "fondo": "canvas",
+      "ratio": 5.16,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "green",
+      "fondo": "surface",
+      "ratio": 5.36,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "purple",
+      "fondo": "review",
+      "ratio": 4.92,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "copper",
+      "fondo": "surface",
+      "ratio": 5.54,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "lime",
+      "fondo": "night",
+      "ratio": 11.1,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "surface",
+      "fondo": "green",
+      "ratio": 5.36,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "blue",
+      "fondo": "running",
+      "ratio": 5.6,
+      "AA_texto_normal": true
+    },
+    {
+      "texto": "danger",
+      "fondo": "surface",
+      "ratio": 6.69,
+      "AA_texto_normal": true
+    }
+  ]
+}

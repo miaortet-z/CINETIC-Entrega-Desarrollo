@@ -1,0 +1,12 @@
+{
+  "fecha": "2026-12-03",
+  "estado": "Prototipo visual. No aplicación conectada.",
+  "referencia_ux": "Kitsu: cronogramas por departamento, matriz de tareas por plano y detalle contextual. Identidad propia CINETIC.",
+  "imagenes": {
+    "puerto": "Original del propietario, imagen IA ilustrativa de Barcelona, conservada sin recompresión.",
+    "planos": "Fotogramas facilitados por el propietario de Ganaderos. No se atribuyen al proyecto ficticio Puerto ni a los costes del ejemplo."
+  },
+  "fotografia": "ARRI ALEXA 35 y Cooke S4/i 35 mm como guía visual en IA. No captura física acreditada.",
+  "color": "Histograma calculado sobre PNG de vista previa. No medida del RAW ni validación de rango dinámico.",
+  "valores": "Todos los importes, fechas, estados y asignaciones son demostrativos."
+}

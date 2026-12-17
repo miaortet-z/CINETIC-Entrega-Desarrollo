@@ -1,0 +1,68 @@
+{
+  "tipo": "Selección de extractos del vídeo de producción facilitado por el propietario",
+  "fuente": "https://f.io/cmdsQoC6",
+  "archivo_origen": "TC_GANADEROS_v.Porta_V4.mp4",
+  "duracion_s": 32,
+  "resolucion": "1920x1080",
+  "fps": 25,
+  "audio": "Sin audio, para demostración visual",
+  "modificaciones": "Cortes y recompresión H.264. Sin interpolación, reescalado ni generación de nuevos planos.",
+  "fragmentos": [
+    {
+      "orden": 1,
+      "inicio_origen_s": 34,
+      "fin_origen_s": 38,
+      "duracion_s": 4,
+      "descripcion": "Paisaje y atmósfera"
+    },
+    {
+      "orden": 2,
+      "inicio_origen_s": 59,
+      "fin_origen_s": 63,
+      "duracion_s": 4,
+      "descripcion": "Localización"
+    },
+    {
+      "orden": 3,
+      "inicio_origen_s": 159,
+      "fin_origen_s": 163,
+      "duracion_s": 4,
+      "descripcion": "Detalle forense"
+    },
+    {
+      "orden": 4,
+      "inicio_origen_s": 259,
+      "fin_origen_s": 263,
+      "duracion_s": 4,
+      "descripcion": "Atrezzo y acción"
+    },
+    {
+      "orden": 5,
+      "inicio_origen_s": 509,
+      "fin_origen_s": 513,
+      "duracion_s": 4,
+      "descripcion": "Investigación"
+    },
+    {
+      "orden": 6,
+      "inicio_origen_s": 684,
+      "fin_origen_s": 688,
+      "duracion_s": 4,
+      "descripcion": "Escenario rural"
+    },
+    {
+      "orden": 7,
+      "inicio_origen_s": 709,
+      "fin_origen_s": 713,
+      "duracion_s": 4,
+      "descripcion": "Personajes y entorno"
+    },
+    {
+      "orden": 8,
+      "inicio_origen_s": 909,
+      "fin_origen_s": 913,
+      "duracion_s": 4,
+      "descripcion": "Búsqueda nocturna"
+    }
+  ]
+}

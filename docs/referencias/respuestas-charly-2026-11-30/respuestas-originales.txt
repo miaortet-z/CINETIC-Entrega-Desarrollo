@@ -1,0 +1,106 @@
+1. ¿Dónde tenemos exactamente la copia el código en los servidores de Zoopa quiero poder estudiar al detalle las pantallas para entenderlo todo bien.
+
+Lo tenemos el servidor de Zoopa dentro de la raíz Postpo, también hacemos una copia de seguridad en github de Postpo dentro del grupo Zoopa.
+2. ¿Cómo se guardan el guion, las fichas, los looks, las imágenes base, los prompts y sus versiones? ¿Hay copias de seguridad?
+ 
+El mismo programa genera unas carpetas dentro del proyecto que lo guardamos  en el servidor. Los prompts no estoy seguro si los guarda en un código .json esto lo tenemos que ver. Coia de seguridad es github.
+ 
+3.  ¿cómo se evita que tu o Xabi escribanis a la vez cosas incompatibles de un mismo proyecto? 
+
+
+Cuando utilizamos la herramienta para generar un nuevo prompt, la casilla cambia de color y queda bloqueada mientras se procesa. También sería interesante añadir un indicador visual que permita identificar qué registros se han actualizado recientemente, ya que actualmente no existe esa funcionalidad.
+ 
+ 
+4. ¿Dónde usamos ChatGPT en el flujo, para qué tareas y con qué modelo? ¿Y en qué pasos entra Claude Code (si es que entra)?
+
+Claude Code es el motor pensante del flujo de trabajo y se encarga de ejecutar las skills de imagen y vídeo.
+En el flujo de True Crime, utilizamos ChatGPT con el modelo 5.6 y un nivel de razonamiento medio, aumentando su capacidad de razonamiento cuando es necesario. Su uso se limita a aquellos casos en los que los frames generados con Nano Banana necesitan retoques específicos que realizamos de forma manual.
+ 
+Si el objetivo fuera generar un storyboard a partir de un guion, recurriríamos directamente a ChatGPT, ya que consideramos que ofrece mejores resultados en este tipo de tareas.
+ 
+También podríamos integrar ChatGPT mediante su API para automatizar esta parte del proceso, aunque de momento todavía no hemos implementado ni probado esta integración.
+
+5. ¿Qué es Captur41 y qué hacemos con Magnific?
+
+No se que es Captur 41. Cuando lo vi en la presentación, pensé que era una herramienta que tú conocías y nosotros desconocíamos. Actualmente, utilizamos Magnific para generar tanto las imágenes como los vídeos.
+
+6. ¿Cómo nos conectamos a Magnific (API, automatización del navegador, a mano)?   
+entendí que copyu&paste para evitar pagar $$$$$ ¿no? ¿Qué modelos de imagen y vídeo usamos de verdad (por debajo de magnific) en cada plano (Nano Banana, Kling 2.5…)?
+ 
+
+
+Nos conectamos a Magnific a través de MCP, lo que permite que nuestra aplicación genere automáticamente los workflows dentro de cada uno de los Spaces. Estos workflows incluyen el nodo de texto con el prompt correspondiente, vinculado al modelo de generación de imagen y, cuando es necesario, a los Character Sheets de referencia.
+De esta manera, nuestra única intervención manual consiste en pulsar el botón de generación dentro de Magnific. Esto es importante porque nos permite aprovechar la modalidad de generación ilimitada que ofrece la plataforma. Si ejecutáramos la generación directamente desde nuestra aplicación, perderíamos esta ventaja y consumiríamos créditos, incrementando los costes de producción.
+Actualmente, utilizamos principalmente los siguientes modelos:
+Generación de imágenes: Nano Banana 2.
+Generación de vídeo: Kling 2.5.
+Generación de vídeo de mayor complejidad: Kling 3.0 o modelos equivalentes, en cuyo caso sí consumimos créditos.
+Magnific también ofrece una modalidad de generación rápida con un cupo mensual limitado. Este cupo se consume en función del volumen de generaciones realizadas. Una vez agotado, podemos seguir generando imágenes y vídeos de forma ilimitada, aunque con tiempos de procesamiento superiores.
+ 
+En situaciones puntuales, cuando tenemos plazos de entrega especialmente ajustados o necesitamos recurrir a modelos más avanzados, utilizamos créditos adicionales. No obstante, este consumo es reducido y se mantiene dentro de unos costes operativos razonables.
+ 
+Nuestra estrategia consiste, por tanto, en automatizar al máximo la preparación de los workflows, aprovechando las capacidades de generación ilimitada de Magnific y reservando el consumo de créditos para aquellos casos en los que la complejidad técnica o la urgencia de producción lo justifiquen. De este modo, optimizamos tanto los tiempos de trabajo como la rentabilidad del proceso de producción audiovisual. Por contra, esta generación en Magnific tiene dos contras: 
+1) las generaciones ilimitadas son solo en 720p (por tanto nativamente nuestros archivos no son el alta definición) y 2) EL hecho de generar las imágenes desde Magnific gratuitamente (y no desde la herramienta pagando mediante API de pago) aplica un flujo de trabajo de envio de prompts e imagens de referencia a Magnific y volver a importantes, lo cual entorpece un poco el flujo de trabajo y ha de tenerse en cuenta.
+ 
+
+7. ¿Guardamos en algún sitio el modelo, la semilla, los parámetros y el coste de cada generación?
+
+Actualmente, no almacenamos los datos asociados a la generación de prompts. Sin embargo, cada vez que se genera un prompt, la herramienta muestra automáticamente una ventana emergente con las siguientes métricas:
+Tiempo de generación: duración del proceso de generación del prompt.
+Coste estimado: importe teórico asociado a la generación. En nuestro caso, no supone un coste adicional, ya que está incluido en la tarifa contratada de Claude. No obstante, la herramienta muestra este valor a título informativo.
+Consumo de tokens: número de tokens utilizados durante el proceso de generación.
+Estos datos permiten conocer el rendimiento y el consumo de recursos de cada generación de forma individual, aunque actualmente no se registran ni se almacenan para su posterior análisis histórico.
+
+
+ 
+Acabamos de comprobar que Magnific permite consultar la semilla (seed) utilizada en la generación de cada imagen. Podríamos incorporar esta funcionalidad a nuestra herramienta y almacenar automáticamente la semilla asociada a cada imagen generada, siempre que sea accesible a través de la integración MCP.
+Esto nos permitiría mejorar la trazabilidad de las generaciones, facilitar su reproducibilidad y disponer de un mayor control sobre la coherencia visual durante el proceso de producción.
+ 
+8. Qué es lo que mas trabajo os lleva hoy en este procesohemos calculado qué coste tiene cada peli de 25 minutos? si siguiesemos el proceso de ganaderos ¿estamos en tres semanas para 25 minutos?
+ 
+Actualmente, no hemos calculado los costes de producción desde Postpo. En el proyecto de Sancho se ha modificado la estructura del capítulo respecto a Ganaderos, reduciendo el vídeo generado con IA e incorporando más imagen fija y grafismo (mapas, recortes de periódicos, etc.). Desde Postpo estamos asumiendo tanto la creación de estos recursos como su animación. Sería conveniente contar con apoyo de grafismo para la creación de los materiales y mantener las animaciones en Postpo.
+ 
+Los principales factores que condicionan los tiempos de producción son:
+Grafismo: falta de apoyo especializado para la creación de recursos gráficos.
+Rigurosidad visual: dificultad para conseguir que la IA respete todos los detalles de personajes, uniformes, insignias y escenarios, incluso disponiendo de Model Sheets. En el caso de Sancho, se añade la dificultad de validar los textos en tailandés.
+Validaciones de True Factory: tiempos de respuesta, sucesivas rondas de feedback y pruebas de diferentes planteamientos antes de tomar decisiones definitivas.
+Con el sistema de automatización implementado, hemos reducido considerablemente los tiempos de generación de prompts y creación de workflows.
+ 
+Si mantuviéramos una estructura similar a la de Ganaderos (donde no teníamos estos nuevos requisitos de grafismo), estimamos que podríamos producir un capítulo en aproximadamente dos semanas. Actualmente, el principal cuello de botella no es la preparación de las generaciones, sino el diseño y animación de grafismo, la rigurosidad de los resultados, las correcciones y los procesos de validación.
+ 
+
+9. ¿Qué significan «Verificado», «Válido» y «Approved», y quién puede cambiar esos estados? El verificado nos confirma que la foto que hay en la carpeta dentro del servidor, que es solo la imagen, coincide con la foto que hay en el guion
+ 
+No significan gran cosa ni aportan nada. Son unos parapetros que puso Claude y que son mas un control interno (Verificado significa que la herramienta ha tenido en cuenta el guion a la hora de generar el prompt). Decimos que no aporta nada porque la SKILL ya se da por hecho que ha realizado siempre dicha verificación interna. EN MAgnific si que hay unas marcas de "Approved" que ponemos nosotros manualmente para saber que esa generación es correcta.
+
+10. ¿Qué hace exactamente «Usar fotograma de salida» y cómo se encadena con el plano siguiente?
+
+El fotograma de salida (End Frame) se utiliza en modelos de generación de vídeo como Kling 3.0 o Kling Omni, que permiten definir tanto una imagen de inicio (Start Frame) como una imagen final (End Frame).
+Por ejemplo, el fotograma inicial muestra a un personaje fuera de una habitación y el fotograma final lo muestra sentado en la cama. Mediante el prompt, indicamos cómo debe desarrollarse la acción entre ambos fotogramas: entrar en la habitación, caminar hasta la cama y sentarse.
+Esta funcionalidad nos permite tener un mayor control sobre la acción, la composición, la continuidad visual y el resultado final del plano, siendo especialmente útil en escenas que requieren una mayor precisión narrativa.
+
+11. ¿Qué cambios invalidan los prompts o los resultados que vienen después?
+------
+
+12. El montaje automático deja el proyecto abierto: ¿en qué software (Premiere imagino...) y en qué formato (XML, EDL…)?
+
+
+El montaje en Premiere no está automatizado. Desde nuestra herramienta, mediante el botón de descarga, los clips se descargan automáticamente, se organizan en las carpetas correspondientes a cada secuencia y se renombran siguiendo la nomenclatura establecida.
+ 
+A partir de ahí, creamos el proyecto de Premiere manualmente, utilizando nuestra plantilla base con la estructura habitual de carpetas, e incorporamos los clips al timeline.
+ 
+Por tanto, lo que está automatizado es la descarga, clasificación y nomenclatura de los clips, pero no la creación del proyecto de Premiere ni el montaje audiovisual.
+ 
+
+13. ¿Dónde se hacen la voz, la música, los SFX, la mezcla, el color y el QC? ¿Con qué resolución, duración y formatos salen las piezas?
+
+La voz en off nos la proporciona True Crime. Desde Postpo incorporamos la música y los efectos de sonido, utilizando principalmente nuestra biblioteca de Artlist.
+ 
+La mezcla de sonido final, la corrección de color y la finalización del capítulo se realizan desde True Crime.
+En cuanto a la resolución, desde Postpo entregamos el material en HD de alta calidad y posteriormente True Crime se encarga del reescalado a 4K.
+ 
+ 
+14. ¿Las bibliotecas se pueden reutilizar entre capítulos, o son solo de cada capítulo?
+ 
+Las Bibliotecas (última pesataña de la derecha del todo, a la derecha de 04 Prompts y videos) se generan automáticamente en cada capitulo. Es un árbol visual de identificadores y etiquetas, para ver como están interrelacionados en esta historia y para poder ver visualmente cómo lo tiene registrado la herramienta. No es que no se pueda, es que no se debería reutilizar entre capítulos porque cada capitulo es diferente y tendrá su propio sistema de personajes, atrezzo, localizaciones, etc
+ 

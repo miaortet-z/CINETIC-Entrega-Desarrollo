@@ -1,0 +1,154 @@
+{
+  "fecha": "2026-12-01",
+  "tipo": "prototipo visual de presentación; no aplicación conectada",
+  "estilo": "composición original inspirada en los patrones acordados de Kitsu y la identidad CINETIC/Zoopa",
+  "codigo_actual_consultado": {
+    "repo": "ZOOPA-Smart-Agency/Postpo",
+    "commit": "e40bc0612bc7147f3f9c380f12efde336fc9f9fa",
+    "archivos": [
+      "true-crime-ai-workflow/web/index.html",
+      "true-crime-ai-workflow/web/fichas.js",
+      "true-crime-ai-workflow/web/fase3.js"
+    ],
+    "metodo": "lectura estática acotada, sin ejecutar servidor"
+  },
+  "medios_origen": "docs/referencias/ganaderos-frameio-2026-12-01/procedencia.json",
+  "datos_simulados": [
+    "guion de ejemplo",
+    "96 planos",
+    "presupuesto y horas",
+    "estados y aprobaciones",
+    "alertas y notas",
+    "permisos",
+    "voces",
+    "formas de onda",
+    "proyecto Premiere",
+    "QC"
+  ],
+  "capturas": {
+    "numero": 10,
+    "dimensiones": [
+      3840,
+      2160
+    ],
+    "lienzo": [
+      1920,
+      1080
+    ],
+    "factor_render": 2,
+    "texto": "HTML nativo renderizado; no texto sintetizado por imagen IA"
+  },
+  "movie": {
+    "duracion_segundos": 56,
+    "resolucion": [
+      1920,
+      1080
+    ],
+    "fps": 25,
+    "audio": false,
+    "mecanica": "recorrido de demostración con cursor interpolado, cambios de estado, fragmento de vídeo y cabezal de montaje",
+    "fragmento_reproducido": {
+      "fuente": "docs/presentacion/assets/ganaderos/CINETIC-Ganaderos-muestra-32s.mp4",
+      "inicio_segundos": 16,
+      "duracion_aproximada": 3.2
+    },
+    "limite": "no mide rendimiento ni representa una operación real del backend"
+  },
+  "comprobaciones": {
+    "render": "sin errores de ejecución y sin medios ausentes",
+    "visual": "diez capturas; corrección de recorte inferior del presupuesto",
+    "interacciones": "navegación, aprobación de plan/plano y montaje→entrega en navegador",
+    "video": "decodificación completa y dimensiones/fps/duración verificadas",
+    "producto": "validación con usuarios y aprobación de diseño pendientes",
+    "movie_navegador": {
+      "duration": 56,
+      "width": 1920,
+      "height": 1080,
+      "paused": false,
+      "currentTime_observado": 22.8766
+    }
+  },
+  "archivos": [
+    {
+      "path": "docs/prototipo-visual/v1/galeria.html",
+      "bytes": 4318,
+      "sha256": "c78b4b42bec3b6552d2896731981eeda25239adc1d1f2d66b16eeb5d669f1152"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/index.html",
+      "bytes": 2155,
+      "sha256": "d2e183a78b300c6affba133c350f3b55cb6720bd31ae275dd7c63a97c6064328"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/styles.css",
+      "bytes": 23670,
+      "sha256": "c8a41a6b07ec04713f6f7f4eda445e74542374f5c249566fe23a03f0937566b5"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/prototype.js",
+      "bytes": 41662,
+      "sha256": "4099f2bc0ed4e8b416d3a328b69abb11a7ab52e6a518e3ca6e90d2e3ddd20f13"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/01-overview-4k.png",
+      "bytes": 1471074,
+      "sha256": "f9f6e1dc4b27c294af29ac1adbd46de3909b0f040e676ba908573aadfa3eed68"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/02-script-4k.png",
+      "bytes": 689282,
+      "sha256": "e0fc4bd7328f03d407def983d5094efb98b3b4d3a2f6c6ec87d520da63fb77d2"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/03-plan-4k.png",
+      "bytes": 677972,
+      "sha256": "61687a047cff2ae4a7b7f45fcb0a93913d8002a32f572903f509da4d6660644d"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/04-library-4k.png",
+      "bytes": 2554890,
+      "sha256": "86ad2e149fc1a0fa0ae802cf88e94f0207272c4ad1b088aed1cb307020fd7ed7"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/05-copilots-4k.png",
+      "bytes": 1670542,
+      "sha256": "6e43fb1dc4d125c8d20e0811b9466fbcf6f9821a074a285bd83cb30c7e5b0fd1"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/06-review-4k.png",
+      "bytes": 2875001,
+      "sha256": "5f47c0695fdfc11b06815023e8304281d64e397cbdfbda191cb1b7172a882316"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/07-edit-4k.png",
+      "bytes": 2040171,
+      "sha256": "90af82e3601421f6f80c4bc685649b40cca0d925427d4590604232b71a5bbb1e"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/08-delivery-4k.png",
+      "bytes": 503937,
+      "sha256": "bad7aeccadb091f5efaa9b0c4421b5a1c8c3e6ac932c06c392cf38b82ce250db"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/09-project-config-4k.png",
+      "bytes": 715834,
+      "sha256": "e32ed8f236e0cf8318d10f928cf0bc9bd2a315ce94fbc57e4ad58db94f092828"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/screenshots/10-reference-validation-4k.png",
+      "bytes": 823257,
+      "sha256": "efc5dd7b92102d3b6529cdec3a8ddbc426fdf613d6830ad47f9c946a9f309a9d"
+    },
+    {
+      "path": "docs/prototipo-visual/v1/vista-general.png",
+      "bytes": 1323671,
+      "sha256": "b1a60029f6c9cd57376d14c5cb8d8f8f087c023a3c03cfb95d3763303b0348a0"
+    },
+    {
+      "path": "output/video/CINETIC-AI-Demo-Producto-v1-56s.mp4",
+      "bytes": 3527145,
+      "sha256": "bad219ee5d8fae4c79dff63176a8b2f28659131739d0576373cb3c1e05c7998a"
+    }
+  ],
+  "fecha_exportacion": "2026-12-02"
+}

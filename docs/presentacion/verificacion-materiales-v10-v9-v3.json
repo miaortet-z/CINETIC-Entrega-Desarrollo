@@ -1,0 +1,103 @@
+{
+  "fecha": "2026-12-03",
+  "pptx": {
+    "file": "output/presentations/CINETIC-AI-Venta-Productoras-v10.pptx",
+    "sha256": "c5c053f3f5c73366706d6915b0abe198f4c13804099c3aadb08093a851d5dcca",
+    "slides": 7,
+    "slides_2_y_7_conservadas": {
+      "2": true,
+      "7": true
+    },
+    "media_por_slide": {
+      "2": [
+        {
+          "path": "ppt/media/cinetic-ganaderos.mp4",
+          "bytes": 23332355,
+          "sha256": "675cfd23100c91a5e95836578f5678d042f14183abcbd35586a8e46c305299fa"
+        }
+      ],
+      "4": [
+        {
+          "path": "ppt/media/cinetic-produccion-v3.mp4",
+          "bytes": 2408811,
+          "sha256": "bc75f5baf75a0d2dd6c3f791b3319e4142609f2733f17a1a3dd68c1631a2b52a"
+        }
+      ]
+    },
+    "estructura_y_geometria": "pass; ver validacion-deck-v10.json",
+    "apertura_powerpoint_mac": "observada sin reparación",
+    "reproduccion_nativa_v10": "pendiente; cambios de ventana durante la comprobación"
+  },
+  "pdf": {
+    "file": "output/pdf/CINETIC-AI-Zoopa-One-Pager-v9.pdf",
+    "sha256": "25759ad9e437105ba0d51d76a919152409cb44431ee5617579c7f454cc122529",
+    "pages": 1,
+    "review": "vista previa A4 revisada visualmente"
+  },
+  "web": {
+    "file": "output/presentations/CINETIC-AI-Presentacion-Interactiva-v3.html",
+    "bytes": 60586245,
+    "sha256": "301a1ac27f9ed82c274f37f978876d4cb9b4f3147a59dbf30b214092c0ac746a",
+    "recursos_incrustados": 16,
+    "chapters": [
+      "pelicula",
+      "caso-crims",
+      "copilotos",
+      "beneficios",
+      "proceso",
+      "aplicaciones",
+      "secuencia"
+    ],
+    "pantallas_futuras": 4,
+    "capturas_actuales": 2,
+    "js_identico_a_fuente": true,
+    "recursos_locales_faltantes": [],
+    "source_browser_checks": [
+      "selección cronograma y fotografía",
+      "ampliación propuesta con leyenda",
+      "ampliación captura actual con leyenda",
+      "A5 cambia panel de aceptación",
+      "sin desbordamiento horizontal en 591 y 1440 px"
+    ],
+    "portable_execution": "estructura/recursos/lógica verificados; apertura file:// no observada"
+  },
+  "screenshots": {
+    "cronograma": {
+      "width": 3840,
+      "height": 2160,
+      "sha256": "070ecae42dc61fbc70e0e534f2a3643b6102d90f76a8520c387f91e8f4900712"
+    },
+    "planos": {
+      "width": 3840,
+      "height": 2160,
+      "sha256": "b77e4813f344dea9367479fd2cb5c20063b4d92d83543a58789244723423d3c5"
+    },
+    "fotografia": {
+      "width": 3840,
+      "height": 2160,
+      "sha256": "088a3fea406becd56eb74225e314c5bc5196680c2f15a10c8804b1fdafb1db7a"
+    },
+    "color": {
+      "width": 3840,
+      "height": 2160,
+      "sha256": "a5e607d619d9dcc45554d454ab064da3e0b7949755545d9a1be03995cbbe72a1"
+    }
+  },
+  "movie": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "codec_type": "video",
+        "width": 1920,
+        "height": 760,
+        "r_frame_rate": "25/1"
+      }
+    ],
+    "format": {
+      "duration": "24.000000"
+    }
+  },
+  "limite": "Artefactos de presentación. No aplicación conectada ni aceptación funcional de la nueva versión."
+}

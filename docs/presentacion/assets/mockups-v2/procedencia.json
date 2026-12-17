@@ -1,0 +1,101 @@
+{
+  "fecha": "2026-12-02",
+  "tipo": "Prototipos visuales de presentación de futura herramienta, no aplicación funcional",
+  "encargo": "Resaltar y animar mockup de fotografía; añadir planificación y montaje. Ventanas rectas sobre fondo verde petróleo.",
+  "disclaimer_visible": "Prototipo visual · datos simulados",
+  "base_funcional": [
+    "docs/prototipo-visual/v1/README.md",
+    "docs/definicion-producto/07-planificador-de-realizacion.md",
+    "docs/definicion-producto/08-viabilidad-y-aprobaciones.md",
+    "docs/definicion-producto/11-copilotos-creativos.md",
+    "docs/presentacion/workflow-guion-entrega.md"
+  ],
+  "fuentes_visuales": [
+    {
+      "path": "docs/referencias/ganaderos-frameio-2026-12-01/frames/ganaderos-000437s.png",
+      "sha256": "d7c1cb2dae8b9f68ae0e1e33f66e25e4df9f132e1b3b674eba67ccc1e9b8c19a"
+    },
+    {
+      "path": "docs/referencias/ganaderos-frameio-2026-12-01/frames/ganaderos-000487s.png",
+      "sha256": "f71dfbea8d784a12c5b5285725f008484bfee415c70e86c76225bd8db5c2f2c8"
+    },
+    {
+      "path": "docs/referencias/ganaderos-frameio-2026-12-01/frames/ganaderos-000512s.png",
+      "sha256": "a5752aefede3065115033f8fba41a168c7554ac262ac244f0f6e13d426bb5e5b"
+    },
+    {
+      "path": "docs/referencias/ganaderos-frameio-2026-12-01/frames/ganaderos-000737s.png",
+      "sha256": "e2ab9d7ccd8a433f15531bc23f662672b54d807ec70a6d3ddb2b6274092c0ce1"
+    },
+    {
+      "path": "docs/referencias/ganaderos-frameio-2026-12-01/frames/ganaderos-000912s.png",
+      "sha256": "ff81c579937fd6ad92366bb26c2d51dd4c6cd91cbb9831c8d4bdb8a8efd47441"
+    }
+  ],
+  "procedencia_imagenes": "Fotogramas del material Ganaderos versión Porta V4 compartido por el propietario; encuadrados dentro de visores, sin afirmar que sean máster emitido ni que todo el original sea IA.",
+  "datos_simulados": [
+    "Coste 10.800 €, objetivo 12.000 €, esfuerzo 96 h, plazo 15 días",
+    "96 planos, mezcla de 28 reutilizados, 24 transformados, 36 generados, 8 grabados",
+    "Partidas, estado de permisos, planes, versiones y aprobaciones",
+    "Directriz, aviso de fotografía, comentario del profesional y solicitud de ajuste",
+    "Timeline, formas de onda, proyecto Premiere y preparación de medios"
+  ],
+  "limites": "Sin llamadas a proveedores, análisis real de imagen, generación, escritura de proyecto Premiere, exportación ni aprobación de producción. La interfaz ilustra objetivos del producto; el montaje operativo actual es manual.",
+  "metodo": "HTML/CSS nativo de presentación renderizado a 1920×1080; estados temporizados capturados a 25 fps y codificados a H.264. Sin texto generado por imagen IA. Scripts privados en .deck-build/mockups-v2.",
+  "archivos": [
+    {
+      "vista": "planificacion",
+      "captura": "docs/presentacion/assets/mockups-v2/planificacion.png",
+      "video": "output/video/CINETIC-UI-Planificacion-v2.mp4",
+      "dimensiones": [
+        1920,
+        1080
+      ],
+      "fps": 25,
+      "duracion_segundos": 8,
+      "frames": 200,
+      "audio": false,
+      "sha256_png": "e194e5dc037f96cd518520e8d976599c07a52989991adc946f0b988450b0632e",
+      "sha256_video": "c688a00e216a38611d90ad5b2555971f441ff2ac3f3b2b6a5809755088fc861b",
+      "bytes_video": 182505
+    },
+    {
+      "vista": "copiloto",
+      "captura": "docs/presentacion/assets/mockups-v2/copiloto.png",
+      "video": "output/video/CINETIC-UI-Copiloto-v2.mp4",
+      "dimensiones": [
+        1920,
+        1080
+      ],
+      "fps": 25,
+      "duracion_segundos": 8,
+      "frames": 200,
+      "audio": false,
+      "sha256_png": "44cc50c9b985a36eca2ef2db77f790e83eac3927d37750dd6ab90e09e566e00f",
+      "sha256_video": "d2dcf5d33c80577dd297d8fdf1398d22e6b5ee368a91a1e443912fca0069c665",
+      "bytes_video": 267802
+    },
+    {
+      "vista": "montaje",
+      "captura": "docs/presentacion/assets/mockups-v2/montaje.png",
+      "video": "output/video/CINETIC-UI-Montaje-v2.mp4",
+      "dimensiones": [
+        1920,
+        1080
+      ],
+      "fps": 25,
+      "duracion_segundos": 8,
+      "frames": 200,
+      "audio": false,
+      "sha256_png": "cf32c2630de321e7abc276ff0376fa5f52c219fbe18b6ebbef30f44d866af9bf",
+      "sha256_video": "b4d5e20aeb98c0fc226aa38beee5f07d56d12d93ef3a997cbd3398a761cd5fec",
+      "bytes_video": 346509
+    }
+  ],
+  "verificacion": {
+    "videos_decodificados_sin_error": true,
+    "sin_audio": true,
+    "errores_js": [],
+    "capturas_revisadas_visualmente": true
+  }
+}

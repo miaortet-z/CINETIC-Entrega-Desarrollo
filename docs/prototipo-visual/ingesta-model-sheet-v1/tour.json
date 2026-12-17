@@ -1,0 +1,27 @@
+{
+  "archivo": "output/video/CINETIC-Ingesta-Biblioteca-14-vistas-56s.mp4",
+  "duracion_s": 56,
+  "fps": 25,
+  "dimensiones": [
+    1920,
+    760
+  ],
+  "audio": false,
+  "vistas": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "tratamiento": "Desplazamiento vertical sobre las 14 maquetas. No graba acciones de la aplicación."
+}

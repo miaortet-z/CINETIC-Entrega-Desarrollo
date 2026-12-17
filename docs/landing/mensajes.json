@@ -1,0 +1,36 @@
+{
+  "estado": "Propuesta editorial de la revisión del 02/12/2026, pendiente de aprobación de marca",
+  "tagline": "El sistema de producción audiovisual con IA para productoras y medios",
+  "titular_campana": "Haz posible la película que imaginas",
+  "boilerplate_corto": "CINETIC.AI es el sistema de producción audiovisual con IA de Zoopa para productoras y medios. Nace de la experiencia en seis películas de true crime para CRIMS de Carles Porta. Su nueva versión, en definición, se diseña para coordinar copilotos con el criterio de los creadores y llegar a una entrega profesional editable.",
+  "boilerplate_largo": "CINETIC.AI es el sistema de producción audiovisual con IA de Zoopa para productoras y medios. Nace del trabajo de profesionales de postproducción y de su experiencia en seis películas de true crime de 25 minutos para CRIMS de Carles Porta, con True Crime Factory.\n\nLa nueva versión está en definición. Su objetivo es coordinar películas 100% IA o híbridas, de 10 segundos a 90 minutos, desde un guion, documentación o material grabado hasta una entrega con calidad broadcast. Cada proyecto define su estilo, los materiales permitidos y su coste objetivo. Los copilotos de dirección, fotografía, vestuario y maquillaje trabajan con las directrices de sus responsables, que conservan las decisiones y las aprobaciones.\n\nEl flujo previsto combina planificación, continuidad, revisión y producción con modelos intercambiables. La entrega incluirá la película final y un proyecto Premiere con primer montaje editable para que el equipo pueda depurarlo y realizar el acabado. Estas funciones amplían el sistema de origen y requieren validación técnica y de producto.",
+  "hero": {
+    "antetitulo": "De Zoopa, para productoras y medios",
+    "titulo": "Haz posible la película que imaginas",
+    "descriptor": "El sistema de producción audiovisual con IA para productoras y medios",
+    "apoyo": "Tu guion, tus materiales y el criterio de tu equipo. Estamos llevando la experiencia de la postproducción a un sistema multiagente para crear películas IA o híbridas, con revisiones durante el proceso y una entrega que puedas seguir editando.",
+    "estado_visible": "Nueva versión en definición, basada en experiencia de producción real con CRIMS de Carles Porta.",
+    "alcance_objetivo": "Objetivo de la nueva versión: películas de 10 segundos a 90 minutos, calidad broadcast y proyecto Premiere editable."
+  },
+  "CTA": {
+    "principal": {
+      "texto": "Revisemos una secuencia",
+      "href": "mailto:carlos.ortet@zoopa.es?subject=CINETIC.AI%20-%20Revisar%20una%20secuencia",
+      "apoyo": "Empecemos por una escena de tu próximo proyecto y el resultado que necesitas conseguir."
+    },
+    "secundario": {
+      "texto": "Ver el caso CRIMS",
+      "destino_seccion": "caso-crims"
+    },
+    "contacto": {
+      "nombre": "Carlos Ortet",
+      "email": "carlos.ortet@zoopa.es",
+      "web": "https://zoopa.es"
+    },
+    "cierre": {
+      "titulo": "Revisemos una secuencia de tu próximo proyecto",
+      "texto": "Trae un guion o describe la escena que necesitas resolver. Revisaremos contigo el material disponible, el resultado que buscas y la parte del proceso en la que Zoopa puede ayudarte. Antes de iniciar la producción, acordaremos un entregable, responsables, criterios de aceptación, coste, plazo y revisiones."
+    }
+  },
+  "fuente": "docs/landing/02-mensajes-y-copys.md"
+}

@@ -1,0 +1,331 @@
+{
+  "fecha": "2026-12-06",
+  "fuente": "output/presentations/CINETIC-AI-Presentacion-Interactiva-v7.html",
+  "sha256_fuente": "5cf76a977ac3b4746882a2cf0891de8e42e66733e472a0e854f3cceb9fe1f1e8",
+  "bytes_html_publico": 368948,
+  "recursos": [
+    {
+      "path": "assets/b54281ac95a9bf186922.png",
+      "bytes": 2183870,
+      "sha256": "b54281ac95a9bf186922318c0f7e1a886c4520012ec3e3ba9ff37aa58d6c2e17",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/21fc454c5cfc68ae5b04.svg",
+      "bytes": 3898,
+      "sha256": "21fc454c5cfc68ae5b0441ee8a80fe2231c337867f4a044183db26f9c56e442a",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/ecb22c57a1795a82f3b3.svg",
+      "bytes": 3881,
+      "sha256": "ecb22c57a1795a82f3b3fb659d9786e4e2d04db461e241c0513510f244ef2e92",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/a5752aefede306511503.png",
+      "bytes": 1603877,
+      "sha256": "a5752aefede3065115033f8fba41a168c7554ac262ac244f0f6e13d426bb5e5b",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/675cfd23100c91a5e958.mp4",
+      "bytes": 23332355,
+      "sha256": "675cfd23100c91a5e95836578f5678d042f14183abcbd35586a8e46c305299fa",
+      "mime": "video/mp4"
+    },
+    {
+      "path": "assets/6a9588d2be4ec38632b4.png",
+      "bytes": 410155,
+      "sha256": "6a9588d2be4ec38632b4d196c9501a61b627326309302069660b9c631760825c",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/f85a374d11c342e1e61d.png",
+      "bytes": 985868,
+      "sha256": "f85a374d11c342e1e61d7a7e7ecb450bbde6fdb4b2bbec530db8e469f8097fe6",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/0512304ca6c9f0cb48ab.webp",
+      "bytes": 74374,
+      "sha256": "0512304ca6c9f0cb48abc775fd8f31910503917cc6f4c323c2edc1dfdaaa6e0f",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/9e4bdf5251604055dc21.png",
+      "bytes": 15704,
+      "sha256": "9e4bdf5251604055dc2185d1764bda6c989625ee9897e09bf4fec260e95427db",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/2dfc38dec449da3c9ade.png",
+      "bytes": 15004,
+      "sha256": "2dfc38dec449da3c9adeaeeb8eff11f39ac5937e0952f7e9ec6229fc19e7e8ff",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/e7e31fdb794d64d195da.png",
+      "bytes": 14566,
+      "sha256": "e7e31fdb794d64d195dade92c1500e22b8a7dc1753268eaddaa0522420f27974",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/6109298fcd89335f2823.png",
+      "bytes": 15474,
+      "sha256": "6109298fcd89335f2823527255a4d928bc0252fc17c574bdb1b0f6401d865473",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/5ad308d03542f2216a6a.png",
+      "bytes": 14061,
+      "sha256": "5ad308d03542f2216a6a44bc2aeab6b68ecbdf89d32d549da651d4166a5f9920",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/3528e628ad1dcd9f914c.png",
+      "bytes": 14205,
+      "sha256": "3528e628ad1dcd9f914c6f3b8fe243a5204eb60c1bcf023f7a498a1fb3bd38ce",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/d38d4880587fb9be8dd2.png",
+      "bytes": 13399,
+      "sha256": "d38d4880587fb9be8dd2480ba6bcd30ef662f6a6251a51240986dc94db96daca",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/f9b04ef422adc860cffc.png",
+      "bytes": 13533,
+      "sha256": "f9b04ef422adc860cffc2cbdcaed49d19924996c1a147ad3ba29a221534a60d2",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/b42e09a3c535bcde2f58.png",
+      "bytes": 14359,
+      "sha256": "b42e09a3c535bcde2f58a988425e8f660cc8e8e7051e4bd0aa656a4852d03c68",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/f5a00d4197ed3bef8afa.png",
+      "bytes": 15425,
+      "sha256": "f5a00d4197ed3bef8afad8b14f31f0027a015746bd4b91dd6b9da17d6d18a7a4",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/591749989183dae4ea73.png",
+      "bytes": 16438,
+      "sha256": "591749989183dae4ea73682a26de34cb17afc8e2b5cede18498b3dc7a9792f55",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/8477532bd9c017f15345.png",
+      "bytes": 12970,
+      "sha256": "8477532bd9c017f153452d5d5ac4032596496586d02812c1bff63df2b581575f",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/30c132a18ed8c5c79fbb.png",
+      "bytes": 1199343,
+      "sha256": "30c132a18ed8c5c79fbbecb7cf4759a63d7254e565348b15bba5cfac867d67c5",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/4ef44f1b613121ddf947.png",
+      "bytes": 1372764,
+      "sha256": "4ef44f1b613121ddf947c32b2b885ae5f2520e656d5a35c8c10a60eb8e6c73e9",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/55174e1b73fc61fa0e99.svg",
+      "bytes": 1249,
+      "sha256": "55174e1b73fc61fa0e9917a77c0ccdf53b7b8d9873c595d2de953c023d474e3e",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/91394ea0f6e0e767cfb4.svg",
+      "bytes": 16619,
+      "sha256": "91394ea0f6e0e767cfb4ad79df7cc3ca8e3b9fd6748c0d5a7e290140251ab03b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/070ecae42dc61fbc70e0.png",
+      "bytes": 675672,
+      "sha256": "070ecae42dc61fbc70e0e534f2a3643b6102d90f76a8520c387f91e8f4900712",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/b77e4813f344dea93674.png",
+      "bytes": 852424,
+      "sha256": "b77e4813f344dea9367479fd2cb5c20063b4d92d83543a58789244723423d3c5",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/e04a869d960f66c67a85.jpg",
+      "bytes": 95995,
+      "sha256": "e04a869d960f66c67a85b6eeb544fa0abc461dbe964a30e63dd14e5fee34a69c",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/b60ac6d1c50e01512aaf.jpg",
+      "bytes": 160336,
+      "sha256": "b60ac6d1c50e01512aaff7b871233fd703ceac71325b0d3c17e8aa8d329e6385",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/42d3c32e4778fb871248.png",
+      "bytes": 317015,
+      "sha256": "42d3c32e4778fb8712481d0657f38d7a32d365007915f07a8f1a98ff25ff805c",
+      "mime": "image/png"
+    },
+    {
+      "path": "assets/76fe50c83890c338b3dd.mp4",
+      "bytes": 1170968,
+      "sha256": "76fe50c83890c338b3dd12994dd70bbe5a700d3fb4abfe66e5878184486f1720",
+      "mime": "video/mp4"
+    },
+    {
+      "path": "assets/e6285d037b502fcee6dc.webp",
+      "bytes": 242764,
+      "sha256": "e6285d037b502fcee6dcb2c8a44761a043d99eb2970e489b2a773efccb66c4d2",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/7f2deb1b17701cf40751.webp",
+      "bytes": 118362,
+      "sha256": "7f2deb1b17701cf4075165960f79f34f2a82e24e55c3441784d2eaee858d4089",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/1e8a0242ea2f93583ff8.svg",
+      "bytes": 1319,
+      "sha256": "1e8a0242ea2f93583ff88d4787bdf90f5d6e96f34a47d97eb8cc3c10b2f5284d",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/a320ed165afe581780d7.svg",
+      "bytes": 1368,
+      "sha256": "a320ed165afe581780d76518f6856c14a591e8579a2ec7a95483a0beeb308429",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/b5aa2e07f66379dca552.svg",
+      "bytes": 1251,
+      "sha256": "b5aa2e07f66379dca552c4978f50e70cb3272d072cc8272029c48f4c14cf4622",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/3857960fea823f4f268d.webp",
+      "bytes": 44936,
+      "sha256": "3857960fea823f4f268d7fc936eb2c74315754c5c1f235961526baba58553024",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/b2f72e9da9928fd0448c.jpg",
+      "bytes": 223368,
+      "sha256": "b2f72e9da9928fd0448cb447b8233d433e4c572be1836aa5694984544b5dead8",
+      "mime": "image/jpeg"
+    },
+    {
+      "path": "assets/9a0b4b690340e842c85b.mp4",
+      "bytes": 6253850,
+      "sha256": "9a0b4b690340e842c85bf21c66aaa0e2e2326ec6816b7748380b7e2b76534bd9",
+      "mime": "video/mp4"
+    },
+    {
+      "path": "assets/d5c9a7352cf218eac6c5.webp",
+      "bytes": 104482,
+      "sha256": "d5c9a7352cf218eac6c51067bb9ebd6e3bf3e5bf4d7d5050fb612a8037def118",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/05bf00779ffd00a40066.svg",
+      "bytes": 1243,
+      "sha256": "05bf00779ffd00a40066516f98147fd8151bdabc50391a78801304dcc7106a74",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/313a06b4f7067fff6d74.svg",
+      "bytes": 1312,
+      "sha256": "313a06b4f7067fff6d744e08f018f24fa86c1d7d9683dae1ff694b679e7978c0",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/84f414c76e98dd5cff3f.svg",
+      "bytes": 1337,
+      "sha256": "84f414c76e98dd5cff3f86a1c49fcdc8a75d1c611284f37b47bbe11e294361cb",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/1adac33b402d4147dcca.svg",
+      "bytes": 1341,
+      "sha256": "1adac33b402d4147dcca02694f63fd020cff611e0549795e7af35004e2bbbdab",
+      "mime": "image/svg+xml"
+    },
+    {
+      "path": "assets/109d7b28e19385e17159.webp",
+      "bytes": 93012,
+      "sha256": "109d7b28e19385e171590f24415e5c88bbb166e1a03e4a46a87586e4b96c2e65",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/f7b7712651a238b7a769.webp",
+      "bytes": 61692,
+      "sha256": "f7b7712651a238b7a7696302bc85b8d6fc74ff3aec94f28d254b2c1c791234e9",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/72ea0f4f86d2e1ea7969.webp",
+      "bytes": 81264,
+      "sha256": "72ea0f4f86d2e1ea79695577a4d7fbb6effb6fb55b8254a0700a4256cbc10e57",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/ef22887b088bfbe0871c.webp",
+      "bytes": 29518,
+      "sha256": "ef22887b088bfbe0871c5086586295a55dcd7f74ece9e78ba8f0fd1fd17ed8e6",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/18ebc9788a470055fac6.webp",
+      "bytes": 34240,
+      "sha256": "18ebc9788a470055fac65408eeb0f5a330bd92eaf508fa2b0027fdeaace41e57",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/0158754be58ff7407ee1.webp",
+      "bytes": 30836,
+      "sha256": "0158754be58ff7407ee18d4f5757e3cff8d9e9bd94f86ed94d0e8d29f619c0c8",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/41b748dde87266c76395.webp",
+      "bytes": 30110,
+      "sha256": "41b748dde87266c7639532e65522609ec123ff37923a18bb42c4b10d8668050b",
+      "mime": "image/webp"
+    },
+    {
+      "path": "assets/0bd34f3f4e510650c19e.webp",
+      "bytes": 28302,
+      "sha256": "0bd34f3f4e510650c19eb61b6b0442db0e8af7f2b847b0305258b4e742b4e127",
+      "mime": "image/webp"
+    }
+  ],
+  "publicacion": "zoopa/cinetic-ai",
+  "repo_publicacion": "https://github.com/498AS/customer-docs",
+  "commit_publicacion": "be3fec54993cd3a54778ced58bdb15ad65e6c05d",
+  "commit_primera_publicacion": "440f330362f59cfc8d5be3288712a9418c70ce19",
+  "url": "https://customer-docs-5ux.pages.dev/zoopa/cinetic-ai/",
+  "idiomas": [
+    "es",
+    "en",
+    "ca"
+  ],
+  "privacidad": "publico",
+  "http": 200,
+  "sha256_html_publicado": "9f48c51eb75c9c100adcb64ab636f91c1f6c0ce4199e4a11d953144cca824824",
+  "deploy_run": "https://github.com/498AS/customer-docs/actions/runs/47641346393",
+  "deploy_conclusion": "success",
+  "reparacion_previa": "https://github.com/498AS/customer-docs/pull/6",
+  "revision": "Posicionamiento profesional y plan de validación propuesto; 428 textos y diez mensajes."
+}

@@ -1,0 +1,31 @@
+OpenMontage es un proyecto de código abierto que convierte un asistente de programación (Claude Code, Codex, Cursor…) en un estudio de producción de vídeo. Se parece mucho a nuestro prototipo, que también usa Claude Code como cerebro, pero lleva más lejos la planificación previa a generar nada.
+No tiene un orquestador propio: el director es el agente. No hay un programa aparte que coordine; en palabras del README, “tu asistente de programación ES el orquestador”. El proyecto tiene tres capas: [github](https://github.com/calesthio/OpenMontage)
+- tools/: herramientas de producción en Python (vídeo, audio, grafismo, mejora, análisis, avatar y subtítulos), que se registran automáticamente. [github](https://github.com/calesthio/OpenMontage)
+- pipeline_defs/: archivos YAML que definen las etapas, las herramientas y los criterios de revisión de cada pipeline. [github](https://github.com/calesthio/OpenMontage)
+- skills/: instrucciones en Markdown, con una skill de “director” por pipeline que le explica al agente cómo ejecutar cada etapa. [github](https://github.com/calesthio/OpenMontage)
+La idea clave: Python solo aporta las herramientas y la persistencia; las decisiones creativas y los criterios de calidad viven en archivos YAML y Markdown legibles. En cada encargo, el agente lee el manifiesto del pipeline, luego la skill de la etapa y después llama a las herramientas. Se revisa a sí mismo, guarda su estado en JSON y te pregunta en los momentos de decisión creativa. [github](https://github.com/calesthio/OpenMontage)
+Todos los pipelines siguen el mismo recorrido: investigación → propuesta → guion → plan de escenas → assets → edición → composición. Antes de renderizar, una validación comprueba el plan; después, se ejecuta una autorrevisión, y el vídeo solo se entrega si la pasa. Hay unos 11-12 pipelines: explicativo animado, cinematográfico, documental, híbrido, doblaje, avatar, etc. [github](https://github.com/calesthio/OpenMontage)
+1. Materiales: revisa lo que le das antes de planificar.
+- Analiza cada archivo que aportas (resolución, códec, canales de audio y duración). Si le das un vídeo de referencia, analiza transcripción, ritmo, escenas, fotogramas clave y estilo, y propone variantes que conservan unos rasgos y cambian otros. [github](https://github.com/calesthio/OpenMontage)
+- Según el análisis de Codex (research/08), el plan de escenas marca de dónde saldrá cada recurso: generado, de archivo, aportado por el cliente o por grabar. El catálogo conserva la procedencia y la licencia de cada clip.
+- Es muy parecido a la escaleta guiada por recursos del sistema de True Crime Factory.
+2. Propuestas: antes de producir, te da a elegir.
+- La etapa de propuesta ofrece 2-3 conceptos diferenciados, con las herramientas que usará, una estimación de coste y una muestra antes de la producción completa. [github](https://github.com/calesthio/OpenMontage)
+- Un archivo de estilo (playbook) fija lenguaje visual, movimiento, ritmo, audio y calidad. Una bitácora registra qué opción se eligió y cuáles se descartaron.
+- Es la base de nuestro “ADN de la productora” y de los perfiles de realización.
+3. Presupuesto: no gasta sin control.
+- Sigue un ciclo de estimar → reservar → conciliar con el gasto real, con tres modos (observar, avisar y limitar). Por defecto pide aprobación para cada acción de más de 0,50 $ y pone un tope total de 10 $, ambos configurables. [github](https://github.com/calesthio/OpenMontage)
+- Para elegir proveedor, puntúa siete criterios: adecuación a la tarea (30%), calidad (20%), control (15%), fiabilidad (15%), coste (10%), latencia (5%) y continuidad (5%). Registra el ganador y las alternativas. [github](https://github.com/calesthio/OpenMontage)
+4. Checkpoints: las aprobaciones son obligatorias.
+- Propuesta, guion, plan de escenas, assets generados y publicación pasan por una puerta de aprobación. El README dice que estas puertas “se imponen, no se sugieren”: no deja marcar una etapa como completada sin aprobación registrada, y archiva los checkpoints sustituidos para conservar el historial. [github](https://github.com/calesthio/OpenMontage)
+- Codex lo confirmó leyendo el código: el control está programado y no se reduce a una instrucción al agente.
+Hay además un tablero en vivo, Backlot. Se va rellenando mientras corre el pipeline y muestra etapas, guiones, tarjetas de escena y gasto. Incluye puertas de aprobación para storyboards y guiones, una biblioteca de proyectos y una opción para reproducir una ejecución. [github](https://github.com/calesthio/OpenMontage)
+Según el análisis de Codex en research/08 y research/11:
+- Las aprobaciones no identifican a nadie. Quien ejecuta el código marca “aprobado”; no hay usuarios, ni cliente, ni nadie con autoridad sobre el gasto.
+- Es para una sola persona y en local. Backlot solo se puede ver, solo escucha en tu propio ordenador y no está preparado para dos usuarios a la vez. El control de presupuesto podría fallar si dos procesos reservan dinero al mismo tiempo.
+- El presupuesto solo cuenta el gasto en APIs. No incluye horas de trabajo, rodaje ni margen.
+- La continuidad entre planos está incompleta. Hay una propuesta abierta (PR 981) que reconoce que falta en el pipeline cinematográfico.
+- No exporta a Premiere ni hace QC broadcast. Su revisión técnica comprueba fotogramas negros, niveles de audio y subtítulos, que es mucho menos que un QC de emisión. [github](https://github.com/calesthio/OpenMontage)
+- Licencia AGPL-3.0. El proyecto se distribuye bajo GNU AGPLv3, que permite uso comercial con obligaciones. Si ofrecemos a clientes una versión modificada como servicio en red, podríamos tener que darles el código. [github](https://github.com/calesthio/OpenMontage)
+Es el sistema más cercano en planificación: propone alternativas con coste, revisa el material, controla el gasto y no avanza sin aprobaciones. La recomendación de Codex en research/11 es usarlo como referencia y posible base parcial de la parte agéntica (pipelines, skills, herramientas, control de costes), no como plataforma completa. La parte de usuarios, aprobaciones del cliente, presupuesto real, bibliotecas, Premiere y broadcast la tendríamos que construir nosotros.
+El paso siguiente que propone Codex es una prueba controlada: ejecutar el mismo caso con OpenMontage y con una base mínima propia, y comparar.

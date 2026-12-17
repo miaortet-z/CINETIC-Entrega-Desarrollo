@@ -1,0 +1,34 @@
+{
+  "fecha": "2026-12-02",
+  "imagen": "Adjunto del propietario, guardado sin recomprimir. Uso ilustrativo, no resultado demostrado de CINETIC. Encuadre en presentación sin modificar el original.",
+  "video": "MP4 aportado por el propietario; 1920×1080/30fps,9.34s. No se atribuye a CINETIC ni a CRIMS.",
+  "archivos": [
+    {
+      "path": "docs/presentacion/assets/brand/zoopa-short.svg",
+      "sha256": "ecb22c57a1795a82f3b3fb659d9786e4e2d04db461e241c0513510f244ef2e92",
+      "bytes": 3881
+    },
+    {
+      "path": "docs/presentacion/assets/brand/zoopa-short-white.svg",
+      "sha256": "21fc454c5cfc68ae5b0441ee8a80fe2231c337867f4a044183db26f9c56e442a",
+      "bytes": 3898
+    },
+    {
+      "path": "docs/presentacion/assets/aportados-2026-12-02/mundo-cinematografico-original.png",
+      "sha256": "205fbcb52fed66ecf3d7c7c00535076e0b6b1b97107e29c2d5e7cfcb6d90d489",
+      "bytes": 277077
+    },
+    {
+      "path": "docs/presentacion/assets/aportados-2026-12-02/video-aportado-original.mp4",
+      "sha256": "9a0b4b690340e842c85bf21c66aaa0e2e2326ec6816b7748380b7e2b76534bd9",
+      "bytes": 6253850
+    }
+  ],
+  "poster": {
+    "archivo": "docs/presentacion/assets/aportados-2026-12-02/video-aportado-poster.jpg",
+    "origen": "video-aportado-original.mp4",
+    "tiempo_segundos": 1,
+    "sha256": "b2f72e9da9928fd0448cb447b8233d433e4c572be1836aa5694984544b5dead8",
+    "uso": "Cartel estático de la referencia visual aportada, no atribuido a CINETIC"
+  }
+}

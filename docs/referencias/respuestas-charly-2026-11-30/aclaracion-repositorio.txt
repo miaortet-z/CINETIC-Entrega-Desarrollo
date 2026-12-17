@@ -1,0 +1,6 @@
+Aclaración posterior del propietario, 30/11/2026:
+El último envío a GitHub fue el 25 de noviembre de 2026: el commit f4e31f1 «Primera versión de True Crime AI Workflow», en el repositorio privado Zoopa-Xabi/true-crime-ai-workflow.
+
+Aclaración posterior del propietario, 30/11/2026:
+Esta es la repo: https://github.com/ZOOPA-Smart-Agency/Postpo/tree/main/true-crime-ai-workflow
+Comprobación autenticada: commit e40bc0612bc7147f3f9c380f12efde336fc9f9fa, 30/11/2026, mensaje de migración desde Zoopa-Xabi.

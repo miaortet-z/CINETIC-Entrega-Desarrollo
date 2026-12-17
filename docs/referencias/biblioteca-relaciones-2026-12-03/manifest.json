@@ -1,0 +1,86 @@
+{
+  "original": "Captura de pantalla 2026-12-03 a las 9.24.11.png",
+  "copia": "mapa-relaciones-original.png",
+  "dimensiones": [
+    4862,
+    2296
+  ],
+  "sha256": "30c132a18ed8c5c79fbbecb7cf4759a63d7254e565348b15bba5cfac867d67c5",
+  "lectura": "S01: P001-P007; S02: P008-P012. P001 vinculado a Daniel Sancho L03, Edwin Arrieta L01, Carles Porta L01, Koh Phangan, Muelle de Koh Phangan y Camión de basura. P008: trabajador del vertedero L01, vertedero municipal y el mismo camión. Otras secuencias visibles no se deducen como vacías ni sin assets.",
+  "miniaturas_extraidas": {
+    "001": [
+      459,
+      368,
+      499,
+      390
+    ],
+    "002": [
+      530,
+      403,
+      570,
+      424
+    ],
+    "003": [
+      548,
+      479,
+      587,
+      500
+    ],
+    "004": [
+      498,
+      540,
+      538,
+      561
+    ],
+    "005": [
+      420,
+      539,
+      460,
+      561
+    ],
+    "006": [
+      372,
+      479,
+      412,
+      500
+    ],
+    "007": [
+      389,
+      403,
+      429,
+      424
+    ],
+    "008": [
+      927,
+      368,
+      967,
+      390
+    ],
+    "009": [
+      1013,
+      431,
+      1053,
+      453
+    ],
+    "010": [
+      979,
+      532,
+      1018,
+      553
+    ],
+    "011": [
+      874,
+      532,
+      914,
+      553
+    ],
+    "012": [
+      843,
+      431,
+      881,
+      453
+    ]
+  },
+  "coordenadas_miniaturas": "Sobre vista de inspección de 1800 px, convertidas proporcionalmente al original. No son fotogramas de calidad máster.",
+  "limite": "Evidencia de interfaz. No demuestra conexión activa, ejecución de modelos o estado backend. Nuevas vistas son rediseño navegable de presentación."
+}

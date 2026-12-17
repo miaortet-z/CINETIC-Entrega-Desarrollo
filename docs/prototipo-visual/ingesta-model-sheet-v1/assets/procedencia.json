@@ -1,0 +1,530 @@
+[
+  {
+    "archivo": "daniel.png",
+    "original_id": 8,
+    "recorte_px": [
+      192,
+      761,
+      345,
+      966
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "darling.png",
+    "original_id": 8,
+    "recorte_px": [
+      844,
+      761,
+      997,
+      966
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "dependienta.png",
+    "original_id": 8,
+    "recorte_px": [
+      1496,
+      761,
+      1649,
+      966
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "edwin.png",
+    "original_id": 8,
+    "recorte_px": [
+      192,
+      1020,
+      345,
+      1224
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "prensa.png",
+    "original_id": 8,
+    "recorte_px": [
+      844,
+      1020,
+      997,
+      1224
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "policia.png",
+    "original_id": 8,
+    "recorte_px": [
+      1496,
+      1020,
+      1649,
+      1224
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "rodolfo.png",
+    "original_id": 8,
+    "recorte_px": [
+      192,
+      1278,
+      345,
+      1480
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "trabajador.png",
+    "original_id": 8,
+    "recorte_px": [
+      844,
+      1278,
+      997,
+      1480
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "bolsas.png",
+    "original_id": 11,
+    "recorte_px": [
+      165,
+      279,
+      260,
+      407
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "camiseta.png",
+    "original_id": 11,
+    "recorte_px": [
+      572,
+      279,
+      668,
+      407
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "cartel.png",
+    "original_id": 11,
+    "recorte_px": [
+      980,
+      279,
+      1076,
+      407
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "cuchillo.png",
+    "original_id": 11,
+    "recorte_px": [
+      165,
+      443,
+      260,
+      570
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "camara.png",
+    "original_id": 11,
+    "recorte_px": [
+      572,
+      443,
+      668,
+      570
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "microfonos.png",
+    "original_id": 11,
+    "recorte_px": [
+      980,
+      443,
+      1076,
+      570
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "furgon.png",
+    "original_id": 11,
+    "recorte_px": [
+      165,
+      604,
+      260,
+      731
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "mochila.png",
+    "original_id": 11,
+    "recorte_px": [
+      572,
+      604,
+      668,
+      731
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "mono.png",
+    "original_id": 11,
+    "recorte_px": [
+      980,
+      604,
+      1076,
+      731
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "ticket.png",
+    "original_id": 11,
+    "recorte_px": [
+      165,
+      1090,
+      260,
+      1218
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "escudo.png",
+    "original_id": 11,
+    "recorte_px": [
+      980,
+      1253,
+      1076,
+      1380
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "chale.png",
+    "original_id": 13,
+    "recorte_px": [
+      161,
+      283,
+      257,
+      411
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "compras.png",
+    "original_id": 13,
+    "recorte_px": [
+      568,
+      283,
+      664,
+      411
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "recreaciones.png",
+    "original_id": 13,
+    "recorte_px": [
+      976,
+      283,
+      1072,
+      411
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "reserva.png",
+    "original_id": 13,
+    "recorte_px": [
+      976,
+      446,
+      1072,
+      574
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "sentencia.png",
+    "original_id": 13,
+    "recorte_px": [
+      568,
+      772,
+      664,
+      900
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "resort.png",
+    "original_id": 14,
+    "recorte_px": [
+      190,
+      347,
+      286,
+      474
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "casa.png",
+    "original_id": 14,
+    "recorte_px": [
+      597,
+      347,
+      693,
+      474
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "comisaria.png",
+    "original_id": 14,
+    "recorte_px": [
+      597,
+      510,
+      693,
+      637
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "juzgado.png",
+    "original_id": 14,
+    "recorte_px": [
+      597,
+      673,
+      693,
+      800
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "mapa.png",
+    "original_id": 14,
+    "recorte_px": [
+      1004,
+      673,
+      1100,
+      800
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "muelle.png",
+    "original_id": 14,
+    "recorte_px": [
+      190,
+      837,
+      286,
+      964
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "playa.png",
+    "original_id": 14,
+    "recorte_px": [
+      1004,
+      837,
+      1100,
+      964
+    ],
+    "uso": "Miniatura extraída, sin alterar el contenido"
+  },
+  {
+    "archivo": "daniel-retrato.png",
+    "original_id": 9,
+    "recorte_px": [
+      228,
+      319,
+      335,
+      427
+    ],
+    "uso": "Miniatura extraída sin alterar contenido"
+  },
+  {
+    "archivo": "daniel-lateral.png",
+    "original_id": 9,
+    "recorte_px": [
+      464,
+      319,
+      571,
+      427
+    ],
+    "uso": "Miniatura extraída sin alterar contenido"
+  },
+  {
+    "archivo": "daniel-espalda.png",
+    "original_id": 9,
+    "recorte_px": [
+      582,
+      319,
+      689,
+      427
+    ],
+    "uso": "Miniatura extraída sin alterar contenido"
+  },
+  {
+    "archivo": "plano-032.png",
+    "original_id": 4,
+    "recorte_px": [
+      671,
+      462,
+      1043,
+      671
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-033.png",
+    "original_id": 4,
+    "recorte_px": [
+      1066,
+      462,
+      1438,
+      671
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-034.png",
+    "original_id": 4,
+    "recorte_px": [
+      1460,
+      462,
+      1832,
+      671
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-035.png",
+    "original_id": 4,
+    "recorte_px": [
+      1853,
+      462,
+      2225,
+      671
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-036.png",
+    "original_id": 4,
+    "recorte_px": [
+      671,
+      1257,
+      1043,
+      1466
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-037.png",
+    "original_id": 4,
+    "recorte_px": [
+      1066,
+      1257,
+      1438,
+      1466
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-206.png",
+    "original_id": 6,
+    "recorte_px": [
+      72,
+      400,
+      450,
+      612
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-207.png",
+    "original_id": 6,
+    "recorte_px": [
+      474,
+      400,
+      852,
+      612
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-135.png",
+    "original_id": 7,
+    "recorte_px": [
+      44,
+      382,
+      416,
+      590
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-136.png",
+    "original_id": 7,
+    "recorte_px": [
+      438,
+      382,
+      810,
+      590
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-137.png",
+    "original_id": 7,
+    "recorte_px": [
+      832,
+      382,
+      1204,
+      590
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-138.png",
+    "original_id": 7,
+    "recorte_px": [
+      1225,
+      382,
+      1597,
+      590
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-139.png",
+    "original_id": 7,
+    "recorte_px": [
+      44,
+      1153,
+      416,
+      1361
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  },
+  {
+    "archivo": "plano-140.png",
+    "original_id": 7,
+    "recorte_px": [
+      438,
+      1153,
+      810,
+      1361
+    ],
+    "uso": "Imagen del plano con su ID visible en el original"
+  }
+]

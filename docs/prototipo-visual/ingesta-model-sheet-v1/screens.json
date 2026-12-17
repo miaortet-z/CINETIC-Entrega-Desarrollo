@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "titulo": "Ingesta y coherencia",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_INGESTA INICIAL.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_INGESTA INICIAL.png",
+    "dimensiones": [
+      2686,
+      1560
+    ],
+    "sha256": "6a9588d2be4ec38632b4d196c9501a61b627326309302069660b9c631760825c",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/01.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/01.png"
+  },
+  {
+    "id": 2,
+    "titulo": "Lectura de la historia",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_1_SINOPSIS ETIQUETADO.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_1_SINOPSIS ETIQUETADO.png",
+    "dimensiones": [
+      2536,
+      1666
+    ],
+    "sha256": "1bac7d1925526a189fa540739ef521f6a9dee6386c474aa694de92c472c89514",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/02.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/02.png"
+  },
+  {
+    "id": 3,
+    "titulo": "Etiquetas del guion",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_2_ETIQUETAS.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_2_ETIQUETAS.png",
+    "dimensiones": [
+      2382,
+      1492
+    ],
+    "sha256": "d769a9cd849a1e4cf96fc195747e3c91b0213219da05b8ae2c733240229abbdd",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/03.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/03.png"
+  },
+  {
+    "id": 4,
+    "titulo": "Personaje y planos",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_2_1 ETOQUETA PERSONAJE.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_2_1 ETOQUETA PERSONAJE.png",
+    "dimensiones": [
+      3092,
+      1854
+    ],
+    "sha256": "6b7fef4b36c6fa1798d44a9dca28bd959381401098e10759633de16a97054427",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/04.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/04.png"
+  },
+  {
+    "id": 5,
+    "titulo": "Secuencias y cobertura",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_3_SECUENCIAS.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_3_SECUENCIAS.png",
+    "dimensiones": [
+      2298,
+      1648
+    ],
+    "sha256": "649bf5b6788fdb6662fb2be969df1c4701d469887ccfe0f358e993e9edf3e29c",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/05.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/05.png"
+  },
+  {
+    "id": 6,
+    "titulo": "Atrezo en contexto",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_4_ ETIQUETA ATREZO.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_4_ ETIQUETA ATREZO.png",
+    "dimensiones": [
+      1780,
+      1044
+    ],
+    "sha256": "0bf15e662be0d30d95f6c4b9a90e7da8837d0523b544e754270ae55aaebda5ad",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/06.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/06.png"
+  },
+  {
+    "id": 7,
+    "titulo": "Elemento documental",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/1 INGESTA/1_4_ELEMENTOS IMPORTANTES.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/1 INGESTA/1_4_ELEMENTOS IMPORTANTES.png",
+    "dimensiones": [
+      1718,
+      1812
+    ],
+    "sha256": "33530ad400ab7ab778b90b13b776c233bc1c4eb4d698af3c13d51e02c785733f",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/07.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/07.png"
+  },
+  {
+    "id": 8,
+    "titulo": "Biblioteca de fichas",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_FICHAS Y LOOKS.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_FICHAS Y LOOKS.png",
+    "dimensiones": [
+      2338,
+      1514
+    ],
+    "sha256": "f85a374d11c342e1e61d7a7e7ecb450bbde6fdb4b2bbec530db8e469f8097fe6",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/08.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/08.png"
+  },
+  {
+    "id": 9,
+    "titulo": "Personaje: rasgos y looks",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_1 PERSONAJES_DANIEL SANCHO.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_1 PERSONAJES_DANIEL SANCHO.png",
+    "dimensiones": [
+      1708,
+      1858
+    ],
+    "sha256": "e68a42952175d9ec61373919fb0603096df16d18f1c4612844def0b38564a449",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/09.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/09.png"
+  },
+  {
+    "id": 10,
+    "titulo": "Vestuario y continuidad",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_1_2_POLICIA TAILANDESA.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_1_2_POLICIA TAILANDESA.png",
+    "dimensiones": [
+      1724,
+      1762
+    ],
+    "sha256": "85fa601add162efb116e987e76141aa2b4f7a20e3f8b03115fce94aec09776b3",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/10.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/10.png"
+  },
+  {
+    "id": 11,
+    "titulo": "Biblioteca de atrezo",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_2_ATREZO.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_2_ATREZO.png",
+    "dimensiones": [
+      1564,
+      1420
+    ],
+    "sha256": "26e0916b4bd9ca8e31c594163bf1bf324fbf3f5a9d429b958626ffefe9fbfcd2",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/11.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/11.png"
+  },
+  {
+    "id": 12,
+    "titulo": "Ficha de objeto",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_2_1_FICHA DE ATREZO CUCHILLO.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_2_1_FICHA DE ATREZO CUCHILLO.png",
+    "dimensiones": [
+      1860,
+      1886
+    ],
+    "sha256": "444683916f72f44b4e575fa54e17c20476097bc9c852ebde75c54d94284c69af",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/12.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/12.png"
+  },
+  {
+    "id": 13,
+    "titulo": "Elementos importantes",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_3_ ELEMENTOS IMPORANTES.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_3_ ELEMENTOS IMPORANTES.png",
+    "dimensiones": [
+      1530,
+      914
+    ],
+    "sha256": "7f5c850fba13839bf9195b17e98d05f547f4d15397783db1a1e30692989feb8d",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/13.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/13.png"
+  },
+  {
+    "id": 14,
+    "titulo": "Localizaciones",
+    "original": "docs/referencias/ingesta-model-sheet-2026-12-03/originales/2 MODEL SHEET/1_4_LOCALIZACIONES.png",
+    "archivo_fuente": "/Users/carlos/Downloads/zoopa_1-ingesta_2026-12-02_0918/2 MODEL SHEET/1_4_LOCALIZACIONES.png",
+    "dimensiones": [
+      1708,
+      1108
+    ],
+    "sha256": "0b8f26bcb12b391a5e7656926003170d2fc317081717fa8e11a43e326e406228",
+    "rediseño": "docs/prototipo-visual/ingesta-model-sheet-v1/screens/14.html",
+    "captura": "docs/prototipo-visual/ingesta-model-sheet-v1/screenshots/14.png"
+  }
+]

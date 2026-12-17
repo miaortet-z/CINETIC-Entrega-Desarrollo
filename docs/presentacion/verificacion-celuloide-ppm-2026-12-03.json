@@ -1,0 +1,151 @@
+{
+  "fecha": "2026-12-03",
+  "estado": "Verificación técnica de maquetas; no aceptación del producto",
+  "originales": [
+    {
+      "id": "CEL-01",
+      "dimensions": [
+        3024,
+        1020
+      ],
+      "sha256": "6e5b928c093ef55d14aab896f2fbb9324d328114acac5a340b1227e49539f084"
+    },
+    {
+      "id": "CEL-02",
+      "dimensions": [
+        3020,
+        866
+      ],
+      "sha256": "d577ea875a04a3681f31dd609b8331d7e8deba79c445d75dd1c894c7348a3941"
+    },
+    {
+      "id": "CEL-03",
+      "dimensions": [
+        2992,
+        394
+      ],
+      "sha256": "2f12b621f1530c6ba891126a4e9bee0983d6ea67c520d787301806f2367319c4"
+    },
+    {
+      "id": "CEL-04",
+      "dimensions": [
+        3024,
+        822
+      ],
+      "sha256": "f1e8164c3e8675b5086c4a30159d94cd9829247c312918ff491f2f4bd1266a66"
+    },
+    {
+      "id": "CEL-05",
+      "dimensions": [
+        3024,
+        760
+      ],
+      "sha256": "ddd743d7b80b3e2bdf5a4a58f0621ecc5bcb3dccccee6604b3aec26fe81ad7c2"
+    },
+    {
+      "id": "CEL-06",
+      "dimensions": [
+        3024,
+        974
+      ],
+      "sha256": "973ed01d26a611d2ef3a3ad728be32974df33f9cafe7bef2c68fee8bc7b0f528"
+    },
+    {
+      "id": "CEL-07",
+      "dimensions": [
+        3024,
+        560
+      ],
+      "sha256": "c562fbc98f3bbd282d4d90892dcac42239d23269bcca05f64900be4f8cd66d6f"
+    },
+    {
+      "id": "CEL-08",
+      "dimensions": [
+        3002,
+        912
+      ],
+      "sha256": "99b95bf9cd1de3eba907d46dd8b3095646c61005a28461797f4afa00c3054c93"
+    },
+    {
+      "id": "CEL-09",
+      "dimensions": [
+        3024,
+        812
+      ],
+      "sha256": "b247d05c1271eac56bf6ae5825a70cd117dc5be2efb09bb1e94d9a448abf791d"
+    },
+    {
+      "id": "CEL-10",
+      "dimensions": [
+        3024,
+        680
+      ],
+      "sha256": "2d9db537da58c20d5715029efe5775528aa9f7180e36b846e20f72a73e778686"
+    }
+  ],
+  "portables": [
+    {
+      "archivo": "output/presentations/CINETIC-AI-PPM-Mockup-v1.html",
+      "bytes": 1655864,
+      "sha256": "b03e821a7040d9f1c251203c5b5f007ffb30a13baacd7117517bcee6d7655cc0",
+      "recursos_incrustados": true
+    },
+    {
+      "archivo": "output/presentations/CINETIC-AI-Design-System-v2.html",
+      "bytes": 5641698,
+      "sha256": "2f175301f205c24d802d0cc1806906a6ac50f798ab8f49a978f52a7b71471ed2",
+      "recursos_incrustados": true
+    },
+    {
+      "archivo": "output/presentations/CINETIC-AI-Presentacion-Interactiva-v5.html",
+      "bytes": 66537885,
+      "sha256": "defc010421eb78fba6d9cc3d96d9fbe3965f533651b8559e4f7aa467a9a1eb0d",
+      "recursos_incrustados": true
+    }
+  ],
+  "kit": {
+    "bytes": 35826323,
+    "archivos": 88,
+    "sha256": "daaddd3feba958c8dcbd4720372e665271ca570a43a0728690421b6fb6066bbe"
+  },
+  "local_links_missing": [],
+  "modelo": {
+    "apartados": 13,
+    "robots": 8,
+    "roles": [
+      "cliente",
+      "agencia",
+      "direccion",
+      "produccion",
+      "consulta",
+      "df"
+    ],
+    "autoridad": "simulada; sin aprobación real"
+  },
+  "navegador": {
+    "ppm_independiente_y_embebida": true,
+    "aprobacion_parcial_y_cierre_tres_roles": true,
+    "cambio_con_base_anterior_conservada": true,
+    "pregunta_respuesta": true,
+    "consulta_sin_aprobacion_edicion": true,
+    "libro_trece_capitulos_exportado": true,
+    "acta_descargada_cierre_con_pendientes": true,
+    "pausa_parallax_presentacion_y_catalogo": true,
+    "foco_al_cerrar_ppm_y_layout": true,
+    "ancho_comprobado": [
+      390,
+      1280
+    ],
+    "desbordamiento_pagina": false,
+    "imagenes_fallidas_con_src": 0,
+    "consola_portable_observacion": "TypeError MutationObserver sin origen informado; símbolo ausente de scripts de autor. Acciones verificadas operativas."
+  },
+  "limites": [
+    "Reducción de movimiento revisada en código/CSS; sin cambiar preferencia del dispositivo",
+    "Restricción de finalizar reunión en consulta revisada estáticamente después de la prueba de cierre",
+    "Sin usuarios, persistencia, permisos reales, concurrencia, envío o generación",
+    "No aplica por capítulo y ampliación específica de referencias definidos, pendientes de control dedicado",
+    "Sin auditoría integral de accesibilidad ni validación con equipo"
+  ],
+  "correccion_editorial": "03/12/2026: objetivo de película broadcast desde guion técnico de investigadores TCF. Sustitución textual en fuente y portable, sin cambios de estructura o estilos."
+}

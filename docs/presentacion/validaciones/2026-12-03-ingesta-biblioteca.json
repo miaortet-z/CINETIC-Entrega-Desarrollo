@@ -1,0 +1,131 @@
+{
+  "fecha": "2026-12-03",
+  "originales": 14,
+  "originales_sha256_verificado": true,
+  "vistas_4k": 14,
+  "render_html": [
+    {
+      "id": "01",
+      "bottom": 983.765625,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "02",
+      "bottom": 952.96875,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "03",
+      "bottom": 954.921875,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "04",
+      "bottom": 968.890625,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "05",
+      "bottom": 1013.3125,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "06",
+      "bottom": 832.171875,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "07",
+      "bottom": 968.890625,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "08",
+      "bottom": 998.78125,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "09",
+      "bottom": 992.015625,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "10",
+      "bottom": 993.1875,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "11",
+      "bottom": 935.28125,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "12",
+      "bottom": 926.609375,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "13",
+      "bottom": 935.28125,
+      "imagesOK": true,
+      "croppedText": []
+    },
+    {
+      "id": "14",
+      "bottom": 926.640625,
+      "imagesOK": true,
+      "croppedText": []
+    }
+  ],
+  "web_fuente_observada": {
+    "ancho_px": 591,
+    "desbordamiento_horizontal": false,
+    "seleccion_pantalla": true,
+    "comparador_original": true,
+    "dialogo": true,
+    "tamano_real": true,
+    "capitulos": 7
+  },
+  "html_portable": {
+    "recursos_incrustados": 29,
+    "pantallas_exacto_con_fuente": 14,
+    "estilos_y_js_internos": true,
+    "limite": "La interacción se verifica en la web fuente. El portable se verifica por estructura y coincidencia de recursos."
+  },
+  "powerpoint": {
+    "slides": 7,
+    "apertura_sin_reparacion_observada": true,
+    "autoplay_slide_3_observado": true,
+    "otras_seis_slides_byte_identicas_v7": true,
+    "integridad_geometria_fuentes_importacion": "pass"
+  },
+  "entregables": [
+    {
+      "archivo": "output/presentations/CINETIC-AI-Venta-Productoras-v9.pptx",
+      "bytes": 41586845,
+      "sha256": "642f86ea2eb91a7bb3d69fbdef2696eeab198bc83ed02dc5bea2ff443b9f9083"
+    },
+    {
+      "archivo": "output/presentations/CINETIC-AI-Presentacion-Interactiva-v2.html",
+      "bytes": 70883560,
+      "sha256": "6c6af10ffa82aae470102ce5f6b9a95aa5b12e072ce049161e9785ff02eaf144"
+    },
+    {
+      "archivo": "output/video/CINETIC-Ingesta-Biblioteca-14-vistas-56s.mp4",
+      "bytes": 3699896,
+      "sha256": "ed93286f8d7ebacad0c05b3da3b43a73ccd71e4a4559fd6dbf4f66a41ad45f29"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "fecha": "2026-12-01",
+  "fuente_facilitada_por": "Carlos Ortet",
+  "url": "https://f.io/cmdsQoC6",
+  "archivo_original": "TC_GANADEROS_v.Porta_V4.mp4",
+  "bytes": 3139683767,
+  "sha256_original": "4e885954e294ae54afc3da1e5c7d6fa82a982646eb0f0907da38f931ade087ae",
+  "original_en_git": false,
+  "original_en_vault": true,
+  "resolucion": "1920x1080",
+  "fps": 25,
+  "duracion_segundos": 1550.52,
+  "fotogramas": [
+    {
+      "archivo": "frames/ganaderos-000037s.png",
+      "segundo": 37,
+      "codigo_tiempo": "00:00:37:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "033e39159cde70466ad34a40eee8b2d8d2876a63da17b1657a1f1793c814ecd8"
+    },
+    {
+      "archivo": "frames/ganaderos-000062s.png",
+      "segundo": 62,
+      "codigo_tiempo": "00:01:02:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a65f8aff4d0a9530bc1f472a92949fcce2d298ef51179986630d04c4de06117e"
+    },
+    {
+      "archivo": "frames/ganaderos-000162s.png",
+      "segundo": 162,
+      "codigo_tiempo": "00:02:42:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e0d9e4fd96ef589f40f0befd26072265238d7ab4a93282fba99cac131afdee56"
+    },
+    {
+      "archivo": "frames/ganaderos-000262s.png",
+      "segundo": 262,
+      "codigo_tiempo": "00:04:22:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "0618cc390c1ca2ec92279440be046c636e00cd12e35d08d3a0c6007f5eb8a13b"
+    },
+    {
+      "archivo": "frames/ganaderos-000387s.png",
+      "segundo": 387,
+      "codigo_tiempo": "00:06:27:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "940e451ff1ef1457452f160256664fc62279a7271a1739b75f23267a5aac0f6f"
+    },
+    {
+      "archivo": "frames/ganaderos-000437s.png",
+      "segundo": 437,
+      "codigo_tiempo": "00:07:17:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "d7c1cb2dae8b9f68ae0e1e33f66e25e4df9f132e1b3b674eba67ccc1e9b8c19a"
+    },
+    {
+      "archivo": "frames/ganaderos-000487s.png",
+      "segundo": 487,
+      "codigo_tiempo": "00:08:07:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "f71dfbea8d784a12c5b5285725f008484bfee415c70e86c76225bd8db5c2f2c8"
+    },
+    {
+      "archivo": "frames/ganaderos-000512s.png",
+      "segundo": 512,
+      "codigo_tiempo": "00:08:32:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "a5752aefede3065115033f8fba41a168c7554ac262ac244f0f6e13d426bb5e5b"
+    },
+    {
+      "archivo": "frames/ganaderos-000687s.png",
+      "segundo": 687,
+      "codigo_tiempo": "00:11:27:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "7ba64118c1b21849f4214db2a305b5d83d2bfbd9609eeef1ff93e01f9eab91ff"
+    },
+    {
+      "archivo": "frames/ganaderos-000712s.png",
+      "segundo": 712,
+      "codigo_tiempo": "00:11:52:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "3b92125e87546cc50fbb0aba78412c4c9a72ba5ecca1dab81428712c401e5588"
+    },
+    {
+      "archivo": "frames/ganaderos-000737s.png",
+      "segundo": 737,
+      "codigo_tiempo": "00:12:17:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "e2ab9d7ccd8a433f15531bc23f662672b54d807ec70a6d3ddb2b6274092c0ce1"
+    },
+    {
+      "archivo": "frames/ganaderos-000787s.png",
+      "segundo": 787,
+      "codigo_tiempo": "00:13:07:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "95fb561b53ef469ed1080d329f10f7f5e5e248affc7d9f3d2c4048be0ba6a450"
+    },
+    {
+      "archivo": "frames/ganaderos-000912s.png",
+      "segundo": 912,
+      "codigo_tiempo": "00:15:12:00",
+      "width": 1920,
+      "height": 1080,
+      "sha256": "ff81c579937fd6ad92366bb26c2d51dd4c6cd91cbb9831c8d4bdb8a8efd47441"
+    }
+  ],
+  "muestra": "../../presentacion/assets/ganaderos/CINETIC-Ganaderos-muestra-32s.mp4",
+  "sha256_muestra": "675cfd23100c91a5e95836578f5678d042f14183abcbd35586a8e46c305299fa"
+}

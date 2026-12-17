@@ -1,0 +1,58 @@
+{
+  "fecha": "2026-12-01",
+  "tipo": "Revisión crítica independiente solicitada por el propietario",
+  "versiones": [
+    {
+      "archivo": "docs/presentacion/cinetic-ai-one-pager-v3.html",
+      "sha256": "c322e703f162c4d44b5d60fdc6301c0e27738ef543506acc6e7208975b0cd589"
+    },
+    {
+      "archivo": "output/pdf/CINETIC-AI-Zoopa-One-Pager-v3.pdf",
+      "sha256": "2e58716331f44871ce55deed30c5ea45f47bbd0f4ee956e911bfc410d29bce8d"
+    },
+    {
+      "archivo": "output/pdf/CINETIC-AI-Zoopa-One-Pager-v3-preview.png",
+      "sha256": "20f115bf95a628b4ee7fb923186601525e20380137ff323a8c29847dd17e3083"
+    },
+    {
+      "archivo": "output/presentations/CINETIC-AI-Venta-Productoras-v3-final.pptx",
+      "sha256": "c0d6d393070db0c0b604955ac70f966de11263bfacca1fe02221b8058eadf590"
+    }
+  ],
+  "perfiles": [
+    "ventas B2B para productoras",
+    "estrategia de startup y posicionamiento B2B",
+    "diseño de decks y sales tools"
+  ],
+  "alcance": "Feedback y propuestas. No cambia los documentos originales ni las decisiones de producto.",
+  "renders_archivados": [
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-1.png",
+      "sha256": "cd65fd961da2f614029f3fd08b3b667fdbab3b78a4d452f7462db839925c1e03"
+    },
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-2.png",
+      "sha256": "7202433cbb19726fe5ff6d1edad340337ac837147295081b0280dbc1936f6d3d"
+    },
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-3.png",
+      "sha256": "546b2da34fcef77773b73a90a23210aa23dba374f2cc1196f7a63fc9a36f150b"
+    },
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-4.png",
+      "sha256": "3947e1daec10c2ca16937227a922b4e5f96f1f7f854ce9984beee8339fabe54a"
+    },
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-5.png",
+      "sha256": "885533aba2746416b8e2bc163379a889cfaf3b649c773ef2657fbabd1f9a533c"
+    },
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-6.png",
+      "sha256": "abec11b6a65b6f71ef33724902ba1a08758fd226ff40d5ba68a5a596279cfec4"
+    },
+    {
+      "archivo": "docs/revisiones/2026-12-01/renders/slide-7.png",
+      "sha256": "25bbff6199748278c9be1a36186b888306b91ac900bd5c1975cb689fa1420c01"
+    }
+  ]
+}
